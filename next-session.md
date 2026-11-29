@@ -6,8 +6,6 @@
 
 1. **30 Kasım 04:00 hasat turunu oku** (Air `~/android-agent/web/ig-temizlik.log`): ilk kez telefon başına tek hesapla koştu. Bakılacak: "hesap kontrolu ... tuttu" satırları, "TELEFON DEGISTI", "hesaba gecilemedi" var mı, "oge kararsiz" uyarısı, yabancı kayıt. Hesap geçişi olmadan bittiyse düzen kalıcıdır, TODO'da yaz ve kurucuya web yolunu (geri alma ve okuma) tura bağlamayı öner.
 
-2. **Meta atölye reklam hesabı `act_1399634115053383`, kurucuyla:** kasadaki `META_ADS_TOKEN` (VidBerry sistem kullanıcısı, uygulama 1288205743155387) bu hesapta #200 alıyor; iş ortağı paylaşımı, passkey, uygulama erişimi denendi, tutmadı (self-branding, 30 Kasım gece). Yapılacak: burak cem portföyünde sistem kullanıcısı aç, hesabı ona ata, VidBerry uygulaması için anahtar üret, kasaya `secrets add meta META_ADS_TOKEN_BENBURAKCEM`; sonra `egitim/reklam/kur.py` bu anahtarı okusun. Kart atölye hesabına burak cem portföyünde eklenir (VidBerry'nin kartı oraya geçmez). Harita `parallax-content/shared/meta-hesap-haritasi.md`.
-
 ## Doğrulanmış durum (2026-11-29 gece)
 
 - **Hasat, telefon başına tek hesap (kurucu kararı 29 Kasım):** iPhone 17 Pro kalıcı `buraksayilar`, iPhone 13 kalıcı `benburakcem`. `harita_tur.py` (`TELEFON`, `telefona_gec`, `zaten_hesapta`, `sabitle`) gönderenin telefonuna geçer; hesap profil sekmesinin başlığından okunur (iOS 27'de DM kutusunda etiket yok, ilk deneme bu yüzden tutmadı). 23:50'de iki tur üst üste iki telefonda da kontrol tuttu, geçiş yok. Telefonla başka iş yapan oturum hesabı değiştirirse geri getirmeli (`telefon-ajani.md` "Günlük temizlik turu"). parallax-content 657aaca.
@@ -21,14 +19,13 @@
 
 ## Kurucu kararı bekleyenler
 
-- Atölye: kişi sayısı (10-14 mi, reklamdaki 20 mi) ve yeni fiyat; sonra Stripe, onay metni, broşür, `/egitim` 3 akşam biçimine. Meta: VidBerry Business'ta reklam hesabının kurucuya atanması ve kart.
-- Hasat web yolu: buraksayilar için Air'de Chrome profili açılıp giriş yapılması.
+- Hasat web yolu: buraksayilar için Air'de Chrome profili açılıp giriş yapılması (tek hesap düzeni tutarsa).
 
 ## Cevap beklenenler
 
-air-orkestrator (istek `20261129-224747-local-assistant.md`: Air `~/CLAUDE.md` ve marketing-agent `CLAUDE.md` reklam satırları), VidBerry oturumu (taşınan reklam klasörleri için dört atıf, commit'siz), Apple (As Shot), Pomerol, konsolosluk vize şubesi, UGE, BLS, Gökhan abi, TikTok Publisher.
+air-orkestrator (marketing-agent `CLAUDE.md` commit'i, onay 30 Kasım'da verildi; iki dosya düzenlemesi doğrulandı), Apple (As Shot), Pomerol, konsolosluk vize şubesi, UGE, BLS, Gökhan abi, TikTok Publisher.
 
 ## Diğer oturumlarda
 
-- self-branding: atölye reklamı ve `reklamlar/` düzeni; benburakcem-ai'de başka oturumların commit'siz değişiklikleri (media.json, YouTube bölüm 1-2, karosel betiği) onların.
+- self-branding: atölye (fiyat, kişi sayısı, Stripe, broşür, /egitim, Meta reklam hesabı) ve `reklamlar/` düzeni onun işi, local-assistant'ın değil (kurucu 2026-11-30); benburakcem-ai'de başka oturumların commit'siz değişiklikleri (media.json, YouTube bölüm 1-2, karosel betiği) onların.
 - parallax-content'te clearwave ve vidberry analiz dosyaları, bülten değişiklikleri başka oturumların, commit'siz.
