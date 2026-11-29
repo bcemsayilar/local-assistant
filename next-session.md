@@ -6,7 +6,9 @@
 
 1. **30 Kasım 04:00 hasat turunu oku** (Air `~/android-agent/web/ig-temizlik.log`): ilk kez telefon başına tek hesapla koştu. Bakılacak: "hesap kontrolu ... tuttu" satırları, "TELEFON DEGISTI", "hesaba gecilemedi" var mı, "oge kararsiz" uyarısı, yabancı kayıt. Hesap geçişi olmadan bittiyse düzen kalıcıdır, TODO'da yaz ve kurucuya web yolunu (geri alma ve okuma) tura bağlamayı öner.
 
-## Doğrulanmış durum (2026-11-29 gece)
+2. **ailab ASML Blender reeli** (kurucu isteği 30 Kasım, `project-benburakcem-ai/posts/2026-11-30_ailab-asml-blender/POST.md`, plan orada): Monster gece üç stil sahnesini tam çözünürlükte render etti (`~/asml-stil/kos.log`, `sac.mp4`, `plazma.mp4`, `ayna.mp4`). Çek, izle, kurucuya göster; stil kararından sonra plan adım 1 ve 2 (okuma, tahmin, GPT-5 metni). Kurucudan beklenen: reelMotion_22'nin yerine geçmesi ve ElevenLabs ses onayı.
+
+## Doğrulanmış durum## Doğrulanmış durum (2026-11-29 gece)
 
 - **Hasat, telefon başına tek hesap (kurucu kararı 29 Kasım):** iPhone 17 Pro kalıcı `buraksayilar`, iPhone 13 kalıcı `benburakcem`. `harita_tur.py` (`TELEFON`, `telefona_gec`, `zaten_hesapta`, `sabitle`) gönderenin telefonuna geçer; hesap profil sekmesinin başlığından okunur (iOS 27'de DM kutusunda etiket yok, ilk deneme bu yüzden tutmadı). 23:50'de iki tur üst üste iki telefonda da kontrol tuttu, geçiş yok. Telefonla başka iş yapan oturum hesabı değiştirirse geri getirmeli (`telefon-ajani.md` "Günlük temizlik turu"). parallax-content 657aaca.
 - **Web'den geri alma ve okuma denemesi:** Air Chrome 9223 (benburakcem) yeni sekmede test metni gönderip geri aldı, doğrulandı (`~/android-agent/web/webtest/geri.mjs`, okuma `bak.mjs`). Web sayfası paylaşımların `/reel/`, `/p/` bağlantısını açıkça gösteriyor; API'nin boş ya da desteksiz verdiği öğe için gerçek denemesi yapılmadı. buraksayilar için Air'de o hesabın Chrome profili ve girişi gerekir (kurucu). Tura bağlanmadı.
