@@ -4,7 +4,7 @@
 
 ## Oturumun ilk işi
 
-1. **Pomerol:** kurucu 27 Kasım'da ödemeyi yapacak (ihtiyaç kredisiyle); ödeme yapıldı deyince taslak `~/Desktop/İspanya/Yazismalar/pomerol-randevu-taslak-2026-11-26.txt` gmail'den uid 15400 thread'ine gider (görüşme önerisi: 28 Kasım Cumartesi 14:00 ya da 27 Kasım Cuma 16:00, İstanbul saati; girişimci izni sorusunun yazılı cevabı görüşmeden önce istenir).
+1. **Pomerol:** ödendi ve randevu maili gitti (27 Kasım, ayrıntı `~/Desktop/İspanya/gunluk.md`); cevap ve görüşme saati bekleniyor.
 
 ## Doğrulanmış durum (2026-11-26)
 
@@ -20,11 +20,11 @@
 
 ## Kurucu kararı bekleyenler
 
-- Claude Max abonelik yenileme günü (Parallax org'a dönüş için).
+- Yok. Claude Max 6 Aralık'ta yenilenir (kurucu 2026-11-29); o gün Air ajanı Parallax org anahtarına döner.
 
 ## Cevap beklenenler
 
-Apple (As Shot 1.1.6 cevabı 27 Kasım gönderildi; uygun görmezse uygulama geri çekilir, yeniden gönderim yok), Pomerol (ödeme ve randevu), İstanbul Başkonsolosluğu vize şubesi (26 Kasım İngilizce hatırlatma), UGE (dört mail), BLS (tek soru: hangi liste esas), Nodisea, Gökhan abi, TikTok Publisher incelemesi.
+Apple (As Shot 1.1.6 cevabı 27 Kasım gönderildi; uygun görmezse uygulama geri çekilir, yeniden gönderim yok), Pomerol (randevu saati), İstanbul Başkonsolosluğu vize şubesi (26 Kasım İngilizce hatırlatma), UGE (dört mail), BLS (tek soru: hangi liste esas), Nodisea, Gökhan abi, TikTok Publisher incelemesi.
 
 ## Diğer oturumlarda
 
