@@ -6,6 +6,8 @@
 
 1. **30 Kasım 04:00 hasat turunu oku** (Air `~/android-agent/web/ig-temizlik.log`): ilk kez telefon başına tek hesapla koştu. Bakılacak: "hesap kontrolu ... tuttu" satırları, "TELEFON DEGISTI", "hesaba gecilemedi" var mı, "oge kararsiz" uyarısı, yabancı kayıt. Hesap geçişi olmadan bittiyse düzen kalıcıdır, TODO'da yaz ve kurucuya web yolunu (geri alma ve okuma) tura bağlamayı öner.
 
+2. **Meta atölye reklam hesabı `act_1399634115053383`, kurucuyla:** kasadaki `META_ADS_TOKEN` (VidBerry sistem kullanıcısı, uygulama 1288205743155387) bu hesapta #200 alıyor; iş ortağı paylaşımı, passkey, uygulama erişimi denendi, tutmadı (self-branding, 30 Kasım gece). Yapılacak: burak cem portföyünde sistem kullanıcısı aç, hesabı ona ata, VidBerry uygulaması için anahtar üret, kasaya `secrets add meta META_ADS_TOKEN_BENBURAKCEM`; sonra `egitim/reklam/kur.py` bu anahtarı okusun. Kart atölye hesabına burak cem portföyünde eklenir (VidBerry'nin kartı oraya geçmez). Harita `parallax-content/shared/meta-hesap-haritasi.md`.
+
 ## Doğrulanmış durum (2026-11-29 gece)
 
 - **Hasat, telefon başına tek hesap (kurucu kararı 29 Kasım):** iPhone 17 Pro kalıcı `buraksayilar`, iPhone 13 kalıcı `benburakcem`. `harita_tur.py` (`TELEFON`, `telefona_gec`, `zaten_hesapta`, `sabitle`) gönderenin telefonuna geçer; hesap profil sekmesinin başlığından okunur (iOS 27'de DM kutusunda etiket yok, ilk deneme bu yüzden tutmadı). 23:50'de iki tur üst üste iki telefonda da kontrol tuttu, geçiş yok. Telefonla başka iş yapan oturum hesabı değiştirirse geri getirmeli (`telefon-ajani.md` "Günlük temizlik turu"). parallax-content 657aaca.
