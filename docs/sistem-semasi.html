@@ -55,9 +55,9 @@ code{font-family:var(--mono);font-size:.86em}
 
 <div class="wrap">
 <header>
-  <div class="eyebrow">Parallax · 29 Kasım 2026, ikinci ev sunucusu</div>
+  <div class="eyebrow">Parallax · 30 Kasım 2026, telefon başına tek hesap</div>
   <h1>Kim neye, hangi yoldan bağlı</h1>
-  <p class="lede">Evde ikinci bir sunucu var: eski Monster laptopa Ubuntu Server kuruldu, NVIDIA ekran kartıyla birlikte Tailscale üzerinden yalnız anahtarla yönetiliyor. Sahibi local-assistant, Air'in orkestratörüne bağlı değil. Gece hasadı da artık kurucu notunda durmuyor, notu okuyup kaydediyor. Kırmızı nokta bu değişiklikle değişen parça.</p>
+  <p class="lede">Gece hasadı artık iPhone'larda hesap değiştirmiyor: 17 Pro kalıcı olarak buraksayilar, 13 kalıcı olarak benburakcem hesabında duruyor, tur gönderenin telefonuna gidiyor. Monster bakımdan çıktı: pil söküldü, macun yenilendi, ağa kablosuz bağlanıyor. Kırmızı nokta bu değişiklikle değişen parça.</p>
 </header>
 
 <div class="board">
@@ -149,7 +149,7 @@ code{font-family:var(--mono);font-size:.86em}
   <g class="n air"><rect x="560" y="520" width="160" height="56" rx="5"/><text class="t" x="572" y="544">Bildirim kapısı</text><text class="s" x="572" y="562">kurucuya_yaz.py</text></g>
   <g class="n air"><rect x="560" y="660" width="160" height="56" rx="5"/><text class="t" x="572" y="684">Monster</text><text class="s" x="572" y="702">Ubuntu, GTX 1050</text></g>
   <circle class="newdot" cx="708" cy="672" r="5"/>
-  <circle class="newdot" cx="928" cy="182" r="5"/>
+  <circle class="newdot" cx="928" cy="262" r="5"/>
   <g class="n air"><rect x="760" y="590" width="180" height="56" rx="5"/><text class="t" x="772" y="614">ObsidianVault</text><text class="s" x="772" y="632">ruya/ gunluk/ spor/</text></g>
 
   <g class="n cloud"><rect x="1005" y="170" width="200" height="70" rx="5"/><text class="t" x="1017" y="194">ig-otomasyon</text><text class="s" x="1017" y="212">Lambda, S3 tmp/, SSM token</text><text class="s" x="1017" y="228">ops anahtarı yazabilir</text></g>
@@ -167,11 +167,12 @@ code{font-family:var(--mono);font-size:.86em}
 <div class="key">
   <span><svg width="44" height="10" aria-hidden="true"><path d="M2 5H36" stroke="var(--edge)" stroke-width="1.6"/><path d="M34 1L42 5L34 9z" fill="var(--edge)"/></svg>komut ya da veri akışı</span>
   <span><svg width="44" height="10" aria-hidden="true"><path d="M2 5H42" stroke="var(--sync)" stroke-width="1.6" stroke-dasharray="6 5"/></svg>iki yönlü senkron</span>
-  <span><svg width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="5" fill="var(--new)"/></svg>29 Kasım değişti</span>
+  <span><svg width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="5" fill="var(--new)"/></svg>30 Kasım değişti</span>
 </div>
 
 <div class="changes">
-  <div><b>Monster</b>Ubuntu Server 26.04 LTS, 8 GB RAM, GTX 1050 3 GB (sürücü 580 server). Tailscale <code>100.120.6.96</code>, kullanıcı <code>bcsayilar</code>, yalnız anahtar; kapak kapalıyken uyumaz. Ne iş yapacağı kurucu kararı bekliyor. Ayrıntı <code>GAG/home-server-monster.md</code>.</div>
+  <div><b>Monster</b>Ubuntu Server 26.04 LTS, 8 GB RAM, GTX 1050 3 GB (sürücü 580 server). Tailscale <code>100.120.6.96</code>, kullanıcı <code>bcsayilar</code>, yalnız anahtar; Wi-Fi <code>sayilar-mesh</code>, pil yok, elektrik gelince kendiliğinden açılmaz (güç tuşu); kapak kapalıyken uyumaz. Ayrıntı <code>GAG/home-server-monster.md</code>.</div>
+  <div><b>Telefon başına tek hesap</b>17 Pro <code>buraksayilar</code>, 13 <code>benburakcem</code>; <code>harita_tur.py</code> gönderenin telefonuna geçer, hesap açıksa geçiş yapmaz, tur sonunda ikisini kendi hesabına döndürür. Başka işte hesap değiştiren oturum geri getirir.</div>
   <div><b>Hasat kurucu notunu okur</b><code>ig-temizlik</code> kayıtsız notta durmaz: bağlı reeli notla okur ya da notu ajan işler, aynen satırı <code>kurucu-dm-notlari.md</code>'ye yazar, sonra geri alır. Data House notları için <code>masaustu-kayitlari.md</code> aynası.</div>
   <div><b>Hasat bekçisi</b><code>com.parallax.hasat-bekci</code> gece turu ve yoklayıcı kayıtlarına her satır yazılışında çalışır; yeni arızayı <code>air-orkestrator/istek/</code>'e bırakır, orkestratör oyun kitabıyla çözer.</div>
 </div>
