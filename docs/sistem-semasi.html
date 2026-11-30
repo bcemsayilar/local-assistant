@@ -55,9 +55,9 @@ code{font-family:var(--mono);font-size:.86em}
 
 <div class="wrap">
 <header>
-  <div class="eyebrow">Parallax · 30 Kasım 2026, telefon başına tek hesap</div>
+  <div class="eyebrow">Parallax · 30 Kasım 2026 gece, render M5 MacBook Pro'ya geçti</div>
   <h1>Kim neye, hangi yoldan bağlı</h1>
-  <p class="lede">Gece hasadı artık iPhone'larda hesap değiştirmiyor: 17 Pro kalıcı olarak buraksayilar, 13 kalıcı olarak benburakcem hesabında duruyor, tur gönderenin telefonuna gidiyor. Monster bakımdan çıktı: pil söküldü, macun yenilendi, ağa kablosuz bağlanıyor. Kırmızı nokta bu değişiklikle değişen parça.</p>
+  <p class="lede">Gece hasadı artık iPhone'larda hesap değiştirmiyor: 17 Pro kalıcı olarak buraksayilar, 13 kalıcı olarak benburakcem hesabında duruyor, tur gönderenin telefonuna gidiyor. Akşam iki değişiklik daha: Android telefon Air'den Monster'a taşındı (internet USB'den), Monster'a Whisper CUDA kuruldu; Blender render kurucunun M5 Pro MacBook Pro'suna geçti (Monster'dan yaklaşık 2,7 kat hızlı). Kırmızı nokta bugün değişen parça.</p>
 </header>
 
 <div class="board">
@@ -74,7 +74,7 @@ code{font-family:var(--mono);font-size:.86em}
   <rect class="zone" x="985" y="20" width="235" height="720" rx="6"/>
   <text class="zl" x="36" y="48">Kurucu</text>
   <text class="zl" x="241" y="48">Mac Pro · yönetim</text>
-  <text class="zl" x="556" y="48">Ev sunucuları · Mac Air, Monster</text>
+  <text class="zl" x="556" y="48">Ev sunucuları · Mac Air, Monster, M5</text>
   <text class="zl" x="1001" y="48">Bulut</text>
 
   <!-- çizgiler (düğümlerin altında kalsın diye önce) -->
@@ -126,6 +126,9 @@ code{font-family:var(--mono);font-size:.86em}
   <!-- local-assistant monster -->
   <path class="e" d="M250 132 H235 V688 H560" marker-end="url(#a)"/>
   <text class="el" x="300" y="680">SSH, Tailscale</text>
+  <!-- local-assistant m5 -->
+  <path class="e" d="M235 688 V730 H850 V718" marker-end="url(#a)"/>
+  <text class="el" x="300" y="724">SSH, render</text>
   <!-- syncthing -->
   <path class="sync" d="M480 618 H760" marker-start="url(#as)" marker-end="url(#as)"/>
   <text class="el" x="530" y="608">Syncthing</text>
@@ -142,14 +145,16 @@ code{font-family:var(--mono);font-size:.86em}
   <g class="n air"><rect x="560" y="90" width="380" height="56" rx="5"/><text class="t" x="572" y="114">air-orkestrator</text><text class="s" x="572" y="132">istek kutusu, Air işleri, hasat arızalarını çözer</text></g>
   <g class="n air"><rect x="560" y="170" width="380" height="56" rx="5"/><text class="t" x="572" y="194">Servisler ve zamanlayıcılar</text><text class="s" x="572" y="212">ig-poll, ig-temizlik 04:00, hasat bekçisi, n8n</text></g>
   <g class="n air"><rect x="560" y="250" width="160" height="56" rx="5"/><text class="t" x="572" y="274">kilit.py</text><text class="s" x="572" y="292">tek sahip, 15 dk</text></g>
-  <g class="n air"><rect x="760" y="250" width="180" height="70" rx="5"/><text class="t" x="772" y="274">Telefonlar</text><text class="s" x="772" y="292">iPhone 17 Pro :8100</text><text class="s" x="772" y="308">iPhone 13 :8101, Android</text></g>
+  <g class="n air"><rect x="760" y="250" width="180" height="70" rx="5"/><text class="t" x="772" y="274">Telefonlar</text><text class="s" x="772" y="292">iPhone 17 Pro :8100</text><text class="s" x="772" y="308">iPhone 13 :8101</text></g>
   <g class="n air"><rect x="560" y="430" width="160" height="56" rx="5"/><text class="t" x="572" y="454">Telegram botu</text><text class="s" x="572" y="472">anahtar kelimeye bakar</text></g>
   <g class="n air"><rect x="760" y="380" width="180" height="56" rx="5"/><text class="t" x="772" y="404">notes.py</text><text class="s" x="772" y="422">ruya, gunluk, spor N</text></g>
   <g class="n air"><rect x="760" y="480" width="180" height="56" rx="5"/><text class="t" x="772" y="504">Claude Code</text><text class="s" x="772" y="522">geri kalan her mesaj</text></g>
   <g class="n air"><rect x="560" y="520" width="160" height="56" rx="5"/><text class="t" x="572" y="544">Bildirim kapısı</text><text class="s" x="572" y="562">kurucuya_yaz.py</text></g>
-  <g class="n air"><rect x="560" y="660" width="160" height="56" rx="5"/><text class="t" x="572" y="684">Monster</text><text class="s" x="572" y="702">Ubuntu, GTX 1050</text></g>
+  <g class="n air"><rect x="560" y="660" width="160" height="56" rx="5"/><text class="t" x="572" y="684">Monster</text><text class="s" x="572" y="702">Whisper, Android</text></g>
   <circle class="newdot" cx="708" cy="672" r="5"/>
   <circle class="newdot" cx="928" cy="262" r="5"/>
+  <g class="n air"><rect x="760" y="662" width="180" height="56" rx="5"/><text class="t" x="772" y="686">M5 MacBook Pro</text><text class="s" x="772" y="704">Blender render</text></g>
+  <circle class="newdot" cx="928" cy="674" r="5"/>
   <g class="n air"><rect x="760" y="590" width="180" height="56" rx="5"/><text class="t" x="772" y="614">ObsidianVault</text><text class="s" x="772" y="632">ruya/ gunluk/ spor/</text></g>
 
   <g class="n cloud"><rect x="1005" y="170" width="200" height="70" rx="5"/><text class="t" x="1017" y="194">ig-otomasyon</text><text class="s" x="1017" y="212">Lambda, S3 tmp/, SSM token</text><text class="s" x="1017" y="228">ops anahtarı yazabilir</text></g>
@@ -171,10 +176,10 @@ code{font-family:var(--mono);font-size:.86em}
 </div>
 
 <div class="changes">
-  <div><b>Monster</b>Ubuntu Server 26.04 LTS, 8 GB RAM, GTX 1050 3 GB (sürücü 580 server). Tailscale <code>100.120.6.96</code>, kullanıcı <code>bcsayilar</code>, yalnız anahtar; Wi-Fi <code>sayilar-mesh</code>, pil yok, elektrik gelince kendiliğinden açılmaz (güç tuşu); kapak kapalıyken uyumaz. Ayrıntı <code>GAG/home-server-monster.md</code>.</div>
+  <div><b>M5 MacBook Pro</b>Kurucunun ikinci MacBook Pro'su, M5 Pro, 24 GB. Tailscale <code>100.69.44.59</code>, kullanıcı <code>cem.sayilar</code>; Blender 5.2.5, EEVEE karesi 1,42 sn (Monster yaklaşık 3,8 sn), çıktı Monster ile özdeş. Prizdeyken ve kapak kapalıyken uyumaz; FileVault açık, yeniden başlarsa kurucu parolası gerekir. Ayrıntı <code>GAG/home-server-m5.md</code>.</div>
+  <div><b>Monster</b>Görevleri Whisper (CUDA, GTX 1050), Android (Galaxy A12 USB, internet gnirehtet ile) ve agentrun (kurulacak); render yedeği. Tailscale <code>100.120.6.96</code>, kullanıcı <code>bcsayilar</code>; elektrik gelince kendiliğinden açılmaz (güç tuşu). Ayrıntı <code>GAG/home-server-monster.md</code>.</div>
   <div><b>Telefon başına tek hesap</b>17 Pro <code>buraksayilar</code>, 13 <code>benburakcem</code>; <code>harita_tur.py</code> gönderenin telefonuna geçer, hesap açıksa geçiş yapmaz, tur sonunda ikisini kendi hesabına döndürür. Başka işte hesap değiştiren oturum geri getirir.</div>
   <div><b>Hasat kurucu notunu okur</b><code>ig-temizlik</code> kayıtsız notta durmaz: bağlı reeli notla okur ya da notu ajan işler, aynen satırı <code>kurucu-dm-notlari.md</code>'ye yazar, sonra geri alır. Data House notları için <code>masaustu-kayitlari.md</code> aynası.</div>
-  <div><b>Hasat bekçisi</b><code>com.parallax.hasat-bekci</code> gece turu ve yoklayıcı kayıtlarına her satır yazılışında çalışır; yeni arızayı <code>air-orkestrator/istek/</code>'e bırakır, orkestratör oyun kitabıyla çözer.</div>
 </div>
 </div>
 </div>
