@@ -1,35 +1,34 @@
-# Next Session - Devir Notu (güncel: 2026-11-30 gece)
+# Next Session - Devir Notu (güncel: 2026-11-30 gece kapanış)
 
 Önce `~/.claude/CLAUDE.md`, sonra `~/Desktop/Parallax Technologies LLC/General App Guidlines/session-organization.md`; servise dokunmadan önce `service-access.md`. Açık işler `TODO.md`'de, nihai hedef ve omurga günlüğü `OMURGA.md`'de; bu dosya devir ve doğrulanmış durumdur, madde listesi değil.
 
-## Oturumun ilk işi
+## Oturumun ilk işi (1 Aralık)
 
-1. **Hasat, telefon başına tek hesap:** 30 Kasım 04:00 turu temiz (kuyruk boş, iki telefonda hesap kontrolü tuttu, geçiş yok). Öğeli ilk turda geri almanın tek hesapla çalıştığını logdan doğrula (Air `~/android-agent/web/ig-temizlik.log`: "hesap kontrolu ... tuttu", "temizle", "GERIALINDI").
+1. **BLS randevusu 09:00:** kurucu kontenjanı denemek istedi (randevu ücretsiz, belgeler hazır değil, uzak tarih seçilecek). Air'de `PROFIL_SAHIBI=local-assistant profil.sh local-assistant ac`, BLS İstanbul sayfası; girişi ve doğrulama kodunu kurucu yapar. BLS'ye "randevulu mu randevusuz mu, hangi kategori" sorusu 30 Kasım'da gitti (243774 talebi), cevabı da kontrol et.
+2. **Pomerol görüşmesi:** kurucu 1 Aralık'ta bekliyor; sorular `~/Desktop/İspanya/Yazismalar/pomerol-gorusme-sorulari.txt` (asıl konu: ENISA girişimci izninde bordrolu maaş gelir sayılır mı). Görüşme notları gelince `gunluk.md` ve yönetim sayfasına işlenir.
+3. **Maaş ve yatırım:** maaş 1 Aralık'ta yatıyor. Kasım netine göre yatırılacak tutar yaklaşık 84 bin TL (gelir 163.500, gider 79.745 TL, TRP 20.000 dahil). Kurucu kararı: İspanya ihtiyacı için para piyasası fonu (stopaj yalnız kazançtan yüzde 17,5, ana parada zarar yok); local-assistant önerisi yaklaşık 45 bin TL TI1, 35 bin TL Midas VT, NVDA (151 dolar, yaklaşık 290 dolar zarar) ve GENIL'e (4,05 TL) ekleme yok. Bölüşümün son hali kurucuda.
 
-2. **ailab ASML Blender reeli self-branding'de** (kurucu 30 Kasım, Fable alt ajanı; `project-benburakcem-ai/posts/2026-11-30_ailab-asml-blender/POST.md`). local-assistant'a yalnız Monster sorunu gelir.
+## Doğrulanmış durum (30 Kasım)
 
-3. **Monster Whisper CUDA:** kurulum 30 Kasım'da arka planda başladı (`~/whisper-kur.log`, sonunda "BITTI"); hız ölç, sonra botun sesli notlarını Monster'a yönlendirme planı (Air tarafı air-orkestrator'a istek).
-
-## Doğrulanmış durum (2026-11-29 gece, 30 Kasım eki)
-
-- **Hasat, telefon başına tek hesap (kurucu kararı 29 Kasım):** iPhone 17 Pro kalıcı `buraksayilar`, iPhone 13 kalıcı `benburakcem`. `harita_tur.py` (`TELEFON`, `telefona_gec`, `zaten_hesapta`, `sabitle`) gönderenin telefonuna geçer; hesap profil sekmesinin başlığından okunur (iOS 27'de DM kutusunda etiket yok, ilk deneme bu yüzden tutmadı). 23:50'de iki tur üst üste iki telefonda da kontrol tuttu, geçiş yok. Telefonla başka iş yapan oturum hesabı değiştirirse geri getirmeli (`telefon-ajani.md` "Günlük temizlik turu"). parallax-content 657aaca.
-- **Web'den geri alma ve okuma denemesi:** Air Chrome 9223 (benburakcem) yeni sekmede test metni gönderip geri aldı, doğrulandı (`~/android-agent/web/webtest/geri.mjs`, okuma `bak.mjs`). Web sayfası paylaşımların `/reel/`, `/p/` bağlantısını açıkça gösteriyor; API'nin boş ya da desteksiz verdiği öğe için gerçek denemesi yapılmadı. buraksayilar için Air'de o hesabın Chrome profili ve girişi gerekir (kurucu). Tura bağlanmadı.
-- **Hasat sahte reel temizliği (29 Kasım):** 48 yabancı kayıt silindi (parallax-content 317bcd1), `tx-read.py` çift açılış kontrolü canlıda doğrulandı.
-- **Monster:** bakım bitti (fan, macun, pil söküldü, Wi-Fi `sayilar-mesh`, tam yük 70 °C, ekran 1 dk'da kararır), elektrik gelince kendiliğinden açılmaz (BIOS'ta ayar yok, denendi). Kurucu 30 Kasım'da Monster görevlerini onayladı: Whisper, agentrun, render ve Android. Android Monster'a USB ile bağlandı, adb ve internet (gnirehtet servisi) çalışıyor; iPhone'lar ve Instagram Chrome profilleri Air'de kalır. Ayrıntı `GAG/home-server-monster.md`.
-- **project-benburakcem-ai dal düzeni (kurucu kararı 29 Kasım):** `cloud/adilet-sov` `dev`'e birleştirildi (ccf5eda), çalışma `dev`'de, `main` `dev` ile aynı noktada; push yok. Self-branding'e bildirildi.
-- **Self-branding temizlik ve reklam evi:** `parallax-content/reklamlar/` açıldı (baf8255), benburakcem-ai 6.425 eski dosya git'ten çıktı (348094e), cemsayilar.com `/seri` commit'lendi (862cd53) ve canlı; kurucu /seri'yi yayından önce görmedi, bilgisi var.
-- **Kitaplar:** kurucunun gönderdiği ve önerilen 22 kitap `~/Desktop/Data House/life/kisisel-gelisim/kitaplar/` (kurucu Sıfırdan Bire ve İknanın Psikolojisi'ni aldı).
-- **Claude anahtarı:** Air ajanı `CLAUDE_API_KEY_PERSONAL`'da; 6 Aralık'ta Max 200 USD ile yenilenince Parallax org anahtarına döner.
+- **Finans paneli yeniden yapıldı:** yan menülü tam genişlik pano, gerçek liquid glass (HyperFrames kütüphanesi, WebGPU). Gerçek cam yalnız güvenli bağlamda açılır: Mac Pro LaunchAgent `com.parallax.finans-tuneli` ile `http://localhost:8686` (çalışıyor); `http://100.108.136.36:8686` CSS cama düşer. Tailscale HTTPS denendi, ACL'de 443 kapalı, kurucu istemedi, kapatıldı. Ayrıntı ve yedekler finance-tracker `CLAUDE.md` "Tasarim".
+- **Finans verisi düzeltildi:** kategori güncelleme uç noktasındaki "database is locked" hatası giderildi; dört mükerrer silindi (maaş 140k Ekim ve Kasım'da iki kez, 15k, 14k, 1.570); maaş kaynağından gelen 50k altı tutar artık iç transfer (12 geçmiş kayıt döndü); kart iadeleri artık pozitif ve asıl alımla eşleşip toplamdan çıkıyor (parser ve `recategorize.py`, "Ä°" bozulması düzeltildi). Yedekler `finance.db.bak-20261130-*`.
+- **M5 MacBook Pro PEAKUP'ın şirket bilgisayarı** (Intune, Defender): yalnız Blender hız denemesi yapıldı (Monster'dan 2,7 kat hızlı), Parallax işi için KULLANILMAZ, render Monster'da (`GAG/home-server-m5.md`).
+- **Monster:** Android (gnirehtet) ve Whisper CUDA çalışıyor, ASML render kuyruğu self-branding'in.
+- **Air ajanı** Max girişinde; 6 Aralık yenilemesinden sonra Parallax org API anahtarına döner (TODO "Claude for Startups").
+- **Rakip:** Doruk Yalçınsoy (İş Güç Yapay Zeka) `egitim/arastirma/rakipler/`'e kaydedildi; ücretsiz yayını 17 Aralık 20:30, atölyemiz 14, 16 ve 18 Aralık (self-branding güncelledi, kurucuya söylendi).
+- **Kurallar:** silmede çıplak değişken yok (`"${O:?}"`, GAG Shell traps ve global `CLAUDE.md`); İspanya'da serbest çalışan yolu önerilmez (hafıza ve vize dosyaları).
 
 ## Kurucu kararı bekleyenler
 
-- Hasat web yolu: buraksayilar için Air'de Chrome profili açılıp giriş yapılması (tek hesap düzeni tutarsa).
+- Yatırım bölüşümünün son hali; Aralık 2024'teki 16.000 TL transfer prim miydi; Ekim giderinin (146 bin) doğrulanması.
+- Ajan atölyesi fikri (kurucu "sonra konuşuruz").
+- Hasat web yolu: buraksayilar için Air'de Chrome profili ve giriş.
 
 ## Cevap beklenenler
 
-air-orkestrator (marketing-agent `CLAUDE.md` commit'i, onay 30 Kasım'da verildi; iki dosya düzenlemesi doğrulandı), Apple (As Shot), Pomerol, konsolosluk vize şubesi, UGE, BLS, Gökhan abi, TikTok Publisher.
+Ecem (ChatPlace ek karusel, önizleme https://dddoksnz5k1rc.cloudfront.net/k/chatplace-ek-465f8789/index.html, takipli link sorusu; mail 30 Kasım gece gitti; W-8BEN kurucuda), Pomerol, BLS, konsolosluk vize şubesi, UGE, SGK, Gökhan abi, TikTok Publisher, Apple (As Shot).
 
 ## Diğer oturumlarda
 
-- self-branding: atölye (fiyat, kişi sayısı, Stripe, broşür, /egitim, Meta reklam hesabı) ve `reklamlar/` düzeni onun işi, local-assistant'ın değil (kurucu 2026-11-30); benburakcem-ai'de başka oturumların commit'siz değişiklikleri (media.json, YouTube bölüm 1-2, karosel betiği) onların.
-- parallax-content'te clearwave ve vidberry analiz dosyaları, bülten değişiklikleri başka oturumların, commit'siz.
+- self-branding: atölye, Stripe, broşür, /egitim, reklamlar ve ChatPlace karuselinin yayını onun işi; DM metninin yeni karusele göre güncellenmesi Ecem'in dönüşüne bağlı.
+- Hasat: telefon başına tek hesap düzeninde öğeli ilk turda geri almanın tuttuğu logdan doğrulanacak (Air `~/android-agent/web/ig-temizlik.log`).
