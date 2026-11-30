@@ -4,7 +4,7 @@
 
 ## Oturumun ilk işi
 
-1. **30 Kasım 04:00 hasat turunu oku** (Air `~/android-agent/web/ig-temizlik.log`): ilk kez telefon başına tek hesapla koştu. Bakılacak: "hesap kontrolu ... tuttu" satırları, "TELEFON DEGISTI", "hesaba gecilemedi" var mı, "oge kararsiz" uyarısı, yabancı kayıt. Hesap geçişi olmadan bittiyse düzen kalıcıdır, TODO'da yaz ve kurucuya web yolunu (geri alma ve okuma) tura bağlamayı öner.
+1. **Hasat, telefon başına tek hesap:** 30 Kasım 04:00 turu temiz (kuyruk boş, iki telefonda hesap kontrolü tuttu, geçiş yok). Öğeli ilk turda geri almanın tek hesapla çalıştığını logdan doğrula (Air `~/android-agent/web/ig-temizlik.log`: "hesap kontrolu ... tuttu", "temizle", "GERIALINDI").
 
 2. **ailab ASML Blender reeli self-branding'de** (kurucu 30 Kasım, Fable alt ajanı; `project-benburakcem-ai/posts/2026-11-30_ailab-asml-blender/POST.md`). local-assistant'a yalnız Monster sorunu gelir.
 
