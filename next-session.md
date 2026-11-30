@@ -6,7 +6,7 @@
 
 1. **30 Kasım 04:00 hasat turunu oku** (Air `~/android-agent/web/ig-temizlik.log`): ilk kez telefon başına tek hesapla koştu. Bakılacak: "hesap kontrolu ... tuttu" satırları, "TELEFON DEGISTI", "hesaba gecilemedi" var mı, "oge kararsiz" uyarısı, yabancı kayıt. Hesap geçişi olmadan bittiyse düzen kalıcıdır, TODO'da yaz ve kurucuya web yolunu (geri alma ve okuma) tura bağlamayı öner.
 
-2. **ailab ASML Blender reeli** (kurucu isteği 30 Kasım, `project-benburakcem-ai/posts/2026-11-30_ailab-asml-blender/POST.md`, plan orada): Monster gece üç stil sahnesini tam çözünürlükte render etti (`~/asml-stil/kos.log`, `sac.mp4`, `plazma.mp4`, `ayna.mp4`). Çek, izle, kurucuya göster; stil kararından sonra plan adım 1 ve 2 (okuma, tahmin, GPT-5 metni). Kurucudan beklenen: reelMotion_22'nin yerine geçmesi ve ElevenLabs ses onayı.
+2. **ailab ASML Blender reeli self-branding'de** (kurucu 30 Kasım, Fable alt ajanı; `project-benburakcem-ai/posts/2026-11-30_ailab-asml-blender/POST.md`). local-assistant'a yalnız Monster sorunu gelir.
 
 ## Doğrulanmış durum## Doğrulanmış durum (2026-11-29 gece)
 
