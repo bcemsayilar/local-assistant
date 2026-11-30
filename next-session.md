@@ -8,12 +8,14 @@
 
 2. **ailab ASML Blender reeli self-branding'de** (kurucu 30 Kasım, Fable alt ajanı; `project-benburakcem-ai/posts/2026-11-30_ailab-asml-blender/POST.md`). local-assistant'a yalnız Monster sorunu gelir.
 
-## Doğrulanmış durum## Doğrulanmış durum (2026-11-29 gece)
+3. **Monster Whisper CUDA:** kurulum 30 Kasım'da arka planda başladı (`~/whisper-kur.log`, sonunda "BITTI"); hız ölç, sonra botun sesli notlarını Monster'a yönlendirme planı (Air tarafı air-orkestrator'a istek).
+
+## Doğrulanmış durum (2026-11-29 gece, 30 Kasım eki)
 
 - **Hasat, telefon başına tek hesap (kurucu kararı 29 Kasım):** iPhone 17 Pro kalıcı `buraksayilar`, iPhone 13 kalıcı `benburakcem`. `harita_tur.py` (`TELEFON`, `telefona_gec`, `zaten_hesapta`, `sabitle`) gönderenin telefonuna geçer; hesap profil sekmesinin başlığından okunur (iOS 27'de DM kutusunda etiket yok, ilk deneme bu yüzden tutmadı). 23:50'de iki tur üst üste iki telefonda da kontrol tuttu, geçiş yok. Telefonla başka iş yapan oturum hesabı değiştirirse geri getirmeli (`telefon-ajani.md` "Günlük temizlik turu"). parallax-content 657aaca.
 - **Web'den geri alma ve okuma denemesi:** Air Chrome 9223 (benburakcem) yeni sekmede test metni gönderip geri aldı, doğrulandı (`~/android-agent/web/webtest/geri.mjs`, okuma `bak.mjs`). Web sayfası paylaşımların `/reel/`, `/p/` bağlantısını açıkça gösteriyor; API'nin boş ya da desteksiz verdiği öğe için gerçek denemesi yapılmadı. buraksayilar için Air'de o hesabın Chrome profili ve girişi gerekir (kurucu). Tura bağlanmadı.
 - **Hasat sahte reel temizliği (29 Kasım):** 48 yabancı kayıt silindi (parallax-content 317bcd1), `tx-read.py` çift açılış kontrolü canlıda doğrulandı.
-- **Monster:** bakım bitti (fan, macun, pil söküldü, Wi-Fi `sayilar-mesh`, tam yük 70 °C, ekran 1 dk'da kararır), elektrik gelince kendiliğinden açılmaz (BIOS'ta ayar yok, denendi). Kurucu "Monster işi bitti" dedi. Açık öneri (kurucu cevaplamadı): Whisper CUDA, agentrun ve render işlerini Monster'a almak; iPhone ve Instagram Chrome profilleri Air'de kalır. Ayrıntı `GAG/home-server-monster.md`.
+- **Monster:** bakım bitti (fan, macun, pil söküldü, Wi-Fi `sayilar-mesh`, tam yük 70 °C, ekran 1 dk'da kararır), elektrik gelince kendiliğinden açılmaz (BIOS'ta ayar yok, denendi). Kurucu 30 Kasım'da Monster görevlerini onayladı: Whisper, agentrun, render ve Android. Android Monster'a USB ile bağlandı, adb ve internet (gnirehtet servisi) çalışıyor; iPhone'lar ve Instagram Chrome profilleri Air'de kalır. Ayrıntı `GAG/home-server-monster.md`.
 - **project-benburakcem-ai dal düzeni (kurucu kararı 29 Kasım):** `cloud/adilet-sov` `dev`'e birleştirildi (ccf5eda), çalışma `dev`'de, `main` `dev` ile aynı noktada; push yok. Self-branding'e bildirildi.
 - **Self-branding temizlik ve reklam evi:** `parallax-content/reklamlar/` açıldı (baf8255), benburakcem-ai 6.425 eski dosya git'ten çıktı (348094e), cemsayilar.com `/seri` commit'lendi (862cd53) ve canlı; kurucu /seri'yi yayından önce görmedi, bilgisi var.
 - **Kitaplar:** kurucunun gönderdiği ve önerilen 22 kitap `~/Desktop/Data House/life/kisisel-gelisim/kitaplar/` (kurucu Sıfırdan Bire ve İknanın Psikolojisi'ni aldı).
