@@ -1,34 +1,33 @@
-# Next Session - Devir Notu (güncel: 2026-11-30 gece kapanış)
+# Next Session - Devir Notu (güncel: 2026-12-02 gece kapanış)
 
 Önce `~/.claude/CLAUDE.md`, sonra `~/Desktop/Parallax Technologies LLC/General App Guidlines/session-organization.md`; servise dokunmadan önce `service-access.md`. Açık işler `TODO.md`'de, nihai hedef ve omurga günlüğü `OMURGA.md`'de; bu dosya devir ve doğrulanmış durumdur, madde listesi değil.
 
-## Oturumun ilk işi (1 Aralık)
+## Oturumun ilk işi (2 Aralık)
 
-1. **BLS randevusu 09:00:** kurucu kontenjanı denemek istedi (randevu ücretsiz, belgeler hazır değil, uzak tarih seçilecek). Air'de `PROFIL_SAHIBI=local-assistant profil.sh local-assistant ac`, BLS İstanbul sayfası; girişi ve doğrulama kodunu kurucu yapar. BLS'ye "randevulu mu randevusuz mu, hangi kategori" sorusu 30 Kasım'da gitti (243774 talebi), cevabı da kontrol et.
-2. **Pomerol görüşmesi:** kurucu 1 Aralık'ta bekliyor; sorular `~/Desktop/İspanya/Yazismalar/pomerol-gorusme-sorulari.txt` (asıl konu: ENISA girişimci izninde bordrolu maaş gelir sayılır mı). Görüşme notları gelince `gunluk.md` ve yönetim sayfasına işlenir.
-3. **Maaş ve yatırım:** maaş 1 Aralık'ta yatıyor. Kasım netine göre yatırılacak tutar yaklaşık 84 bin TL (gelir 163.500, gider 79.745 TL, TRP 20.000 dahil). Kurucu kararı: İspanya ihtiyacı için para piyasası fonu (stopaj yalnız kazançtan yüzde 17,5, ana parada zarar yok); local-assistant önerisi yaklaşık 45 bin TL TI1, 35 bin TL Midas VT, NVDA (151 dolar, yaklaşık 290 dolar zarar) ve GENIL'e (4,05 TL) ekleme yok. Bölüşümün son hali kurucuda.
+1. **Hasat 04:00 turu:** Air `~/android-agent/web/ig-temizlik.log`. 1 Aralık 10:44 elle turunda 5 öğe geri alındı ama 13 meşgul olduğu için 17 Pro'da hesap geçişi yapıldı ve 17 Pro benburakcem'de kaldı (TODO hasat maddesi). Gece turunda 17 Pro'nun buraksayilar'a dönüp dönmediğine ve tek hesap düzeninin tutup tutmadığına bak.
+2. **TikTok Parallax Publisher:** 2 Aralık 00:40'ta yeniden incelemeye gitti (durum "In review"). Portal girişi Air ana Chrome'da (9223), yalnız kendi açtığın sekmede çalış. Sonuç gelince "Review comments" oku; onaylanırsa `tiktok-publisher/deploy.sh prod`.
+3. **İspanya:** Pomerol yazılı raporu geldi ve özeti `~/Desktop/İspanya/gunluk.md` içinde (2026-12-01 ve 2026-12-02 bölümleri, bütün araştırma bulgularıyla). Kurucunun kararını bekleyen: PEAKUP'la 18. madde istisnası ve Ar-Ge teşviki görüşmesi, Pomerol'e cevap ve Ek I belgeleri.
 
-## Doğrulanmış durum (30 Kasım)
+## Doğrulanmış durum (1 ve 2 Aralık)
 
-- **Finans paneli yeniden yapıldı:** yan menülü tam genişlik pano, gerçek liquid glass (HyperFrames kütüphanesi, WebGPU). Gerçek cam yalnız güvenli bağlamda açılır: Mac Pro LaunchAgent `com.parallax.finans-tuneli` ile `http://localhost:8686` (çalışıyor); `http://100.108.136.36:8686` CSS cama düşer. Tailscale HTTPS denendi, ACL'de 443 kapalı, kurucu istemedi, kapatıldı. Ayrıntı ve yedekler finance-tracker `CLAUDE.md` "Tasarim".
-- **Finans verisi düzeltildi:** kategori güncelleme uç noktasındaki "database is locked" hatası giderildi; dört mükerrer silindi (maaş 140k Ekim ve Kasım'da iki kez, 15k, 14k, 1.570); maaş kaynağından gelen 50k altı tutar artık iç transfer (12 geçmiş kayıt döndü); kart iadeleri artık pozitif ve asıl alımla eşleşip toplamdan çıkıyor (parser ve `recategorize.py`, "Ä°" bozulması düzeltildi). Yedekler `finance.db.bak-20261130-*`.
-- **M5 MacBook Pro PEAKUP'ın şirket bilgisayarı** (Intune, Defender): yalnız Blender hız denemesi yapıldı (Monster'dan 2,7 kat hızlı), Parallax işi için KULLANILMAZ, render Monster'da (`GAG/home-server-m5.md`).
-- **Monster:** Android (gnirehtet) ve Whisper CUDA çalışıyor, ASML render kuyruğu self-branding'in.
-- **Air ajanı** Max girişinde; 6 Aralık yenilemesinden sonra Parallax org API anahtarına döner (TODO "Claude for Startups").
-- **Rakip:** Doruk Yalçınsoy (İş Güç Yapay Zeka) `egitim/arastirma/rakipler/`'e kaydedildi; ücretsiz yayını 17 Aralık 20:30, atölyemiz 14, 16 ve 18 Aralık (self-branding güncelledi, kurucuya söylendi).
-- **Kurallar:** silmede çıplak değişken yok (`"${O:?}"`, GAG Shell traps ve global `CLAUDE.md`); İspanya'da serbest çalışan yolu önerilmez (hafıza ve vize dosyaları).
+- **İspanya bulguları (gunluk.md'de kaynaklarıyla):** Pomerol yazılı raporu görüşmedeki CE.1 önerisini geri çekti; yol 18. madde istisnası ya da PEAKUP'ın İspanya kaydı. Vergi anlaşması m. 15.2 183 günü herhangi bir 12 aylık dönemde sayar (BOE metni okundu): 12 aylık kalış İspanya'da vergisiz olmaz, vergisiz kalış yalnız yaklaşık 6 aylık tek dönem. Her yıl 6 ay düzeninde vergi sınırı ile oturumun dışarıda kalma sınırı çakışıyor. GİB özelge arşivinde Ar-Ge personelinin yurt dışından çalışmasına emsal yok (en yakın 38662). 10766 sayılı Karar merkez dışı oranı 31.12.2026'ya kadar bilişim personelinde yüzde 100 yaptı. Kurucu Ar-Ge personeli.
+- **GİB özelge arşivi API ile aranabiliyor:** `POST https://gib.gov.tr/api/gibportal/mevzuat/ozelge/list?page=0&size=50&sortFieldName=ozelgeTarih&sortType=DESC`, gövde `{"status":2,"deleted":false,"ktype":99,"title":"<terim>","kanunNo":"<terim>","description":"<terim>"}`, anahtarsız; özelge metni sonuçtaki `description` alanında (HTML).
+- **TikTok:** ret sebebi yalnız Website URL'ydi; ana sayfaya Parallax Publisher satırı eklendi (parallax-site 7d75ca3, canlı), Website URL ana sayfa yapıldı. Portal tuzakları TODO maddesinde.
+- **Google Cloud "Spend cap lifted" (1 Aralık):** VidBerry'nin 100 TRY aylık tavanı 24 Kasım'da dolmuştu, ay başında sıfırlandı; harcayan doğrudan Google'a bağlı outfit-from-reference şablonu (kurucu "sorun yok" dedi). Tavan dolunca o şablon ay sonuna kadar hata verir. GAG `spend-limits.md` güncel tavanlarla düzeltildi.
+- **Finans:** kontrol listesi finance-tracker `CLAUDE.md`'de ("Her ekstrede kontrol listesi"); panel ve veri düzeltmeleri 30 Kasım'daki gibi.
+- **M5 PEAKUP'ın bilgisayarı,** Parallax işi için kullanılmaz; render ve Whisper CUDA Monster'da.
 
 ## Kurucu kararı bekleyenler
 
-- Yatırım bölüşümünün son hali; Aralık 2024'teki 16.000 TL transfer prim miydi; Ekim giderinin (146 bin) doğrulanması.
-- Ajan atölyesi fikri (kurucu "sonra konuşuruz").
-- Hasat web yolu: buraksayilar için Air'de Chrome profili ve giriş.
+- İspanya: PEAKUP görüşmesi (18. madde, Ar-Ge teşviki), Pomerol'e cevap ve belgeler, bilgilenme amaçlı GİB özelgesi istenip istenmediği, BLS denemesi için kategori.
+- Yatırım bölüşümünün son hali (1 Aralık maaşı); Aralık 2024'teki 16.000 TL transfer prim miydi; Ekim giderinin doğrulanması.
+- Ajan atölyesi fikri (kurucu "sonra konuşuruz"); hasat web yolu için buraksayilar Chrome profili.
 
 ## Cevap beklenenler
 
-Ecem (ChatPlace ek karusel, önizleme https://dddoksnz5k1rc.cloudfront.net/k/chatplace-ek-465f8789/index.html, takipli link sorusu; mail 30 Kasım gece gitti; W-8BEN kurucuda), Pomerol, BLS, konsolosluk vize şubesi, UGE, SGK, Gökhan abi, TikTok Publisher, Apple (As Shot).
+TikTok Publisher incelemesi, Pomerol (rapor sonrası sorular), BLS (243774), konsolosluk vize şubesi, UGE, SGK, Ecem (ChatPlace), Gökhan abi, Apple (As Shot).
 
 ## Diğer oturumlarda
 
-- self-branding: atölye, Stripe, broşür, /egitim, reklamlar ve ChatPlace karuselinin yayını onun işi; DM metninin yeni karusele göre güncellenmesi Ecem'in dönüşüne bağlı.
-- Hasat: telefon başına tek hesap düzeninde öğeli ilk turda geri almanın tuttuğu logdan doğrulanacak (Air `~/android-agent/web/ig-temizlik.log`).
+- self-branding: atölye, Stripe, broşür, /egitim, reklamlar ve ChatPlace karuseli; parallax-content ve ig-otomasyon'daki commit'lenmemiş dosyalar onun ya da diğer oturumların (bu oturum dokunmadı).
+- Air ajanı Max girişinde; 6 Aralık yenilemesinden sonra Parallax org API anahtarına döner (TODO "Claude for Startups").
