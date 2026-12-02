@@ -20,7 +20,7 @@
 ## Kurucu kararı bekleyenler
 
 - İspanya: PEAKUP görüşmesi (18. madde, Ar-Ge teşviki), Pomerol'e cevap ve belgeler, bilgilenme amaçlı GİB özelgesi istenip istenmediği, BLS denemesi için kategori.
-- Yatırım bölüşümünün son hali (1 Aralık maaşı); Aralık 2024'teki 16.000 TL transfer prim miydi; Ekim giderinin doğrulanması.
+- Aralık 2024'teki 16.000 TL transfer prim miydi. (Yatırım: 80.000 TL para piyasası fonu alındı; Ekim panelde harcama 92.682, yatırım 54.990, kurucu doğruladı, 2026-12-02.)
 - Ajan atölyesi fikri (kurucu "sonra konuşuruz"); hasat web yolu için buraksayilar Chrome profili.
 
 ## Cevap beklenenler
