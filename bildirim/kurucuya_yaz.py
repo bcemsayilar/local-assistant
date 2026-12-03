@@ -21,6 +21,10 @@ import json, os, sys, time, urllib.parse, urllib.request
 D = os.path.dirname(os.path.abspath(__file__))
 ENV = os.path.join(os.path.dirname(D), ".env")
 MOD, NABIZ, OLAY = (os.path.join(D, x) for x in ("mod", "nabiz.json", "olaylar.jsonl"))
+# Kurucu karari 2026-12-03: "bana artik sadece atolye mesajinda ciddi mesaj varsa bildirim gelsin". Bu dosya varken kapi Telegram'a
+# hicbir sey gondermez (engel dahil), olaylar yalniz olaylar.jsonl'a yazilir; Mac Pro oturumlari oradan okur. Atolye ciddi bildirimi
+# ig-otomasyon'dan (huni.telegram) dogrudan gider, bu kapidan gecmez. Geri acmak: dosyayi sil.
+SUSTUR = os.path.join(D, "sustur")
 NABIZ_BAYAT_S = 600  # Mac Pro nabzi 2 dakikada bir gelir; 10 dakika gelmezse Mac Pro ulasilamaz sayilir
 YONETIM = ("local-assistant", "self-branding")
 ONEMLI = ("hata", "karar", "engel")  # "engel" (2026-11-10, kurucu karari): bir is durdu ya da atlandi; her zaman Telegram'a gider, mod ve nabiz bakilmaz
@@ -58,7 +62,8 @@ def gonder(metin, seviye="bilgi", kaynak="?"):
     """Olayi kaydeder; kurala gore gerekiyorsa Telegram'a da yollar. Hicbir zaman istisna firlatmaz. Donus: Telegram'a gitti mi."""
     try:
         m = mod()
-        if seviye not in ONEMLI: git, sebep = False, "bilgi seviyesi"
+        if os.path.exists(SUSTUR): git, sebep = False, "susturuldu: kurucu karari 2026-12-03"
+        elif seviye not in ONEMLI: git, sebep = False, "bilgi seviyesi"
         elif seviye == "engel": git, sebep = True, "engel: her zaman"
         elif m == "to-go": git, sebep = True, "to-go modu"
         elif not pro_aktif(): git, sebep = True, "Mac Pro yonetim oturumlari ulasilamaz"
