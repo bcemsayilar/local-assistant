@@ -19,7 +19,7 @@
 
 ## Kurucu kararı bekleyenler
 
-- Continental: POC repo adı ve yeri, LinkedIn uygulama başvurularının başlatılması, çıkar çatışması kararı, PEAKUP sözleşmesinin verilmesi; istifa ve İspanya sıralaması (istifa dijital göçebe yolunu bitirir).
+- Continental: POC repo adı ve yeri, LinkedIn uygulama başvurularının başlatılması, çıkar çatışması kararı, PEAKUP sözleşmesinin verilmesi. 
 - ozgeas93'e cevap (sohbet kurucuda) ve 24 saati geçen 7 huni kişisi (TODO ig-otomasyon maddesi).
 - Site danışmanlık yüzünün yeniden açılması ve metni (TODO).
 - İspanya: PEAKUP görüşmesi (18. madde, Ar-Ge teşviki), Pomerol'e cevap ve belgeler, BLS 16 Aralık kategorisi.
