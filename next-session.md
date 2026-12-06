@@ -1,35 +1,34 @@
-# Next Session - Devir Notu (güncel: 2026-12-04 kapanış)
+# Next Session - Devir Notu (güncel: 2026-12-06 kapanış)
 
-Önce `~/.claude/CLAUDE.md`, sonra `~/Desktop/Parallax Technologies LLC/General App Guidlines/session-organization.md`; servise dokunmadan önce `service-access.md`. Açık işler `TODO.md`'de, nihai hedef ve omurga günlüğü `OMURGA.md`'de; bu dosya devir ve doğrulanmış durumdur, madde listesi değil.
+Önce `~/.claude/CLAUDE.md`, sonra `~/Desktop/Parallax Technologies LLC/General App Guidlines/session-organization.md`; servise dokunmadan önce `service-access.md`. Açık işler `TODO.md`'de, nihai hedef ve günlük `OMURGA.md`'de.
 
 ## Oturumun ilk işi
 
-1. **Atölye reklam DM'leri (canlı, Meta reklamları 11 Aralık'a kadar):** CloudWatch `/aws/lambda/ig-otomasyon-webhook`'ta yeni reklam lead'lerinde `ad_delivered` ve `huni_enroll_reklam`, cevaplarında `huni_agent` (model Gemini) var mı bak; statik reklamdan ilk gelişte `ig_post_media_id`'yi `handler.AD_MEDIA`'ya ekle. Gemini cevaplarını oku, talimata uymayanlar varsa (`sonnet_talimat.md`, örnek "sevindim" açılışı) talimatı sıkılaştır.
-2. **Hasat gecesi:** `ig-temizlik.log`'da (a) "harita suresi" satırındaki `grep_zaman_asimi` listesi (3 Aralık kök neden ölçümü), (b) "sohbet turu basladi" satırının artık tek yazıldığı, (c) tur özetinde "bekliyor 0". Sonucu `parallax-content/shared/harvest/SORUN-GUNLUGU.md`'ye yaz.
-3. **Continental:** kurucu teklifi Yelda'ya atınca dönüşe göre ilerle (`continental-yelda/README.md`, `gunluk.md`); POC repo kararı ve LinkedIn uygulama başvuruları bekliyor.
+1. **Continental dönüşü:** me@cemsayilar.com gelen kutusunda Continental sunucusundan geri dönen e-posta (bounce) var mı, Yelda cevap verdi mi bakılır (`bin/mail ara is "contitech OR mailer-daemon newer_than:2d"`). Teklif 2026-12-06 akşamüstü `burak@parallaxtechnologies.net`'ten gitti; ayrıntı `continental-yelda/gunluk.md` 2026-12-06.
+2. **DMARC geri sıkma testi:** `burak@` adresinden bcsayilar@gmail.com'a bir deneme gönderilir (betik kalıbı: `bin/mail` SMTP oturumu `me@cemsayilar.com`, başlık `From: burak@parallaxtechnologies.net`), başlıkta `dkim=pass header.i=@parallaxtechnologies.net` görülürse Cloudflare `_dmarc` kaydı `p=reject; sp=reject; adkim=s; aspf=s` yapılır (TODO maddesi). Görülmezse bir gün daha beklenir; Google'ın verdiği süre 48 saat.
+3. **Önceki oturumdan doğrulanmamış:** atölye reklam DM'leri (CloudWatch `/aws/lambda/ig-otomasyon-webhook`, `ad_delivered` ve `huni_enroll_reklam`) ve hasat gecesi günlüğü (`ig-temizlik.log` harita süresi ve tur özeti); 4 Aralık'tan beri bakılmadı.
 
-## Doğrulanmış durum (3 ve 4 Aralık)
+## Doğrulanmış durum (6 Aralık)
 
-- **Telegram susturuldu:** Air `~/Projects/local-assistant/bildirim/sustur` varken `kurucuya_yaz.py` Telegram'a hiçbir seviye göndermez (denendi), olaylar `olaylar.jsonl`'da ve Mac Pro hook'unda. Kurucuya Telegram'dan giden tek bildirim ig-otomasyon'un atölye kişisi `ciddi` bildirimi. Kural `session-organization.md` "Notifying the founder" sonunda.
-- **ig-otomasyon:** huni ajanı ve bekçi Gemini (`huni.SAGLAYICI`, yazar `gemini-3.1-pro-preview`, bekçi `gemini-3.5-flash`); canlı deneme: kod sorusu normal, fiyat ciddi, "bot musun" olta. Anthropic (iki org, 0 dolar) ve OpenAI (üç anahtar, "no credits") kredisi yok; kurucu Max varken API parası ödemiyor (hafıza `api-parasi-odenmez`). OpenAI yolu kodda (SSM `openai-key`). Reklam tanıma, Meta otomatik cevap echo'su ve hazır cümle düzeltmeleri `dev`'de (7932180, 7aa1035, 1dcd325), push edilmedi.
-- **Continental teklifi:** `rapor/parallax-x-continental.pdf` kapak artı 5 sayfa, masaüstünde bağ; kaynak `.src.html`, birleştirme betiği yok (logo sembolleri ve Continental logosu `.src` içindeki yer tutuculara Python ile gömülüp Chrome headless ile basılıyor; logolar simple-icons 13.21.0 ve Wikimedia Commons `Continental_logo.svg`). Vergi araştırması ve mali müşavir soruları README'de.
-- **Finans Aralık:** 80.000 TL fon manuel yatırım satırı (2026-12-01), 1 Aralık TRP banka satırı `recategorize.py` ile otomatik internal; kontrol notu finance-tracker `CLAUDE.md` "Aralik ayi notu".
-- **Sözleşme şablonları:** `~/Desktop/Parallax Technologies LLC/sozlesme-sablonlari/` (isimsiz, PEAKUP kaynaklı orijinaller çöpte).
-- **Sistem şeması** 4 Aralık güncel (bildirim susturma, reklam DM'leri, Gemini).
+- **Continental teklifi:** 9 sayfa PDF (kapak, içindekiler, tanıtım, bölümler, ticari koşullar: lisans SLA'ya bağlı, sınırsız kullanıcı, AWS aylık yaklaşık 250 ile 500 dolar), kaynak `rapor/parallax-x-continental.src.html`, basım `birlestir.sh`. Beş modelin değerlendirmesi `degerlendirme/ozet.md`, Philipp soruları `philipp-sorulari-ve-cevaplari.md`. Nasıl yapılır `~/Desktop/Freelance Projects/teklif-hazirlama.md`.
+- **Market Pro POC:** demo verisi tamamen kurgusal (müşteri ekranlarından hiçbir ad ya da sayı yok), rakip reklamları gerçek; video v5 S3'te, video bağlantısı indirmesi kapalı oynatıcı sayfası (`marketing-intel-poc` c15581b). Film bilgisi `parallax-content/shared/knowledge/product-launch-video/`.
+- **parallaxtechnologies.net:** danışmanlık ana sayfası kurucu onaylı; Publisher ürün sayfası yayında (Individual, Pro, Business; fiyatlar yer tutucu); e-posta imza görselleri `assets/mail/`.
+- **E-posta:** `burak@parallaxtechnologies.net` Workspace takma adı, Gmail'de gönderen adresi ve "Parallax" imzası; gelen Cloudflare yönlendirmesiyle; DMARC geçici `p=none`. Cloudflare Email Sending denendi, kapatıldı. Ayrıntı `GAG/service-access.md` "E-posta".
+- **Drive:** bcsayilar'daki üç tablo me@cemsayilar.com Drive'ına kopyalandı (`Self Branding/`: İçerik Bankası, n8n_content_flow_4; `Parallax Technologies/`: Financial Statement). Asılları bcsayilar'da duruyor (TODO).
+- **Sistem şeması** 6 Aralık güncel (Market Pro POC, şirket e-postası).
 
 ## Kurucu kararı bekleyenler
 
-- Continental: POC repo adı ve yeri, LinkedIn uygulama başvurularının başlatılması, çıkar çatışması kararı, PEAKUP sözleşmesinin verilmesi. 
-- ozgeas93'e cevap (sohbet kurucuda) ve 24 saati geçen 7 huni kişisi (TODO ig-otomasyon maddesi).
-- Site danışmanlık yüzünün yeniden açılması ve metni (TODO).
-- İspanya: PEAKUP görüşmesi (18. madde, Ar-Ge teşviki), Pomerol'e cevap ve belgeler, BLS 16 Aralık kategorisi.
+- Publisher fiyatları ve plan sınırları.
+- Demo erişiminin ne zaman kapatılacağı (görüşmeden sonra ya da iş olmazsa).
+- PEAKUP: iş sözleşmesinin verilmesi, yazılı yan faaliyet izni istenip istenmeyeceği.
+- İspanya: PEAKUP İK'ya 18. madde e-postası (kurucu gönderecek), BLS 16 Aralık kategorisi.
 
 ## Cevap beklenenler
 
-Yelda (teklif), Pomerol (rapor sonrası sorular), BLS (243774), konsolosluk vize şubesi, UGE, SGK, Ecem (ChatPlace), Gökhan abi, Apple (As Shot). TikTok Publisher sonucu e-postayla gelir (TODO'dan çıktı, tuzaklar `service-access.md`).
+Yelda (teklif), Pomerol, BLS, konsolosluk vize şubesi, UGE, SGK, Ecem (ChatPlace), Gökhan abi, Apple (As Shot), YouTube API denetimi (yalnız teşekkür e-postası geldi), TikTok Publisher incelemesi, LinkedIn Community Management API onayı.
 
 ## Diğer oturumlarda
 
-- self-branding ("Reel 12 v2 sonnet güncelleme"): atölye reklamları, hazır sorular (`egitim/reklam/kur_buzkiran.py`), ChatPlace; reklam DM düzeltmelerinden haberdar edildi. ig-otomasyon'daki `kurallar/*.json` değişiklikleri onun ya da diğer oturumların, bu oturum dokunmadı.
-- parallax-content'te `ledger.md`, `durum.jsonl` ve hasat dosyaları başka oturumların; bu oturumun işleri commit'li.
-- Air ajanı Max girişinde.
+- self-branding: atölye reklamları ve içerik; bu oturum `parallax-content`'te yalnız `shared/kodla-tasarim/unslop.md` ve `shared/knowledge/product-launch-video/` ile `shared/knowledge/README.md` satırına dokundu.
+- parallax-content'te başka oturumlardan kalan commit'lenmemiş dosyalar var (clearwave ve vidberry analiz, self-branding refs); bu oturumun değil.
