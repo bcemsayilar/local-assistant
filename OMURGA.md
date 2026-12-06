@@ -10,6 +10,9 @@ Atölye (12 Aralık, 10 ödeme) kurucu kararıyla 2026-11-25'te self-branding'e 
 
 ## Günlük
 
+### 2026-12-06
+- Kurucunun omurgaya ve Parallax'ın yönüne aday tezi (henüz karar değil, "aklında olsun"): araçlar tek yüze toplanacak (Copilot Power Apps, Fabric, RPA gibi araçları yutacak; 2026-12-04 PEAKUP toplantısındaki görüş). Yeni dönemin işi yapay zekâ ajanlarının governance, adoption, development ve security'si. Kurucunun notu, aynen: "yapay zeka geliştikçe, araç uzmanlıkları değil alan uzmanlıkları değer kazanacak. "power platform developer" "ios developer" yerine eski "sistem mimarı" "altyapı network uzmanı" talebi oluşacak. araçlar tek yüzleştikçe, önümüzdeki on yılda "yazılım prompterı", "dizayn prompterı" gibi roller olabilir. kimse power bi'a doğrudan veri yüklemeyecek. copilota verip, onun power bi'ın yaptıklarını yapmasını ve bize göstermesini isteyeceğiz; nasıl yaptığı, hangi aracı kullandığı, hangi lisansa sahip olduğunun bilgisi, daha da ileride seçimi bizde olmayacak belki." parallaxtechnologies.net'teki yaklaşım bölümü bu tezin müşteriye dönük haliyle yazılıyor (governance, adoption, development, security); tezin kendisi siteye kopyalanmadı.
+
 ### 2026-11-25
 - Atölye işi self-branding'e devredildi (kurucu kararı). Karta tıklayan 8 kişiye kişiye özel mesaj gitti (08:05 iki, 10:00 altı; `elle_mesaj` 8, `elle_skip` 0); 15:10 itibarıyla logda cevap yok.
 
