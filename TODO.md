@@ -16,7 +16,7 @@ Kurucu kararı 2026-11-17: liste omurgaya göre sadeleştirildi (kurumsal yapay 
 
 ## MENTORLUK
 
-- [ ] **Mentorluk ve hızlandırma başvuruları (kurucu kararı 2026-12-02: "Arya hariç hepsine saldıralım"):** program tablosu, tarihler ve durum yalnız `~/Desktop/Parallax Technologies LLC/Mentorluk/README.md`. Sıra: Garanti BBVA Partners (yıl boyu başvuru, hemen), İTÜ Çekirdek 2027 sektörel kuluçka (son gün 3 Ocak 2027), Workup ve PİLOT çağrıları izlenir, Founder Institute ücretli (karar kurucuda), KOSGEB uygunluğu bakılır. Başvurular ürün üzerinden yapılır (Ajan Güvencesi ya da WhatsApp CRM ajanı; Launchspace'te geliştirilecek ürün). Her programda önce Türkiye şirketi şartı bakılır (Parallax Delaware LLC).
+- [ ] **Mentorluk ve hızlandırma başvuruları (kurucu kararı 2026-12-02: "Arya hariç hepsine saldıralım"):** program tablosu, tarihler ve durum yalnız `~/Desktop/Parallax Technologies LLC/Mentorluk/README.md`. Sıra: İTÜ Çekirdek 2027 sektörel kuluçka (son gün 3 Ocak 2027; önce PEAKUP sözleşmesi okunur), Garanti BBVA Partners Nisan 2027 sonunda (kurucu kararı 2026-12-06, gerekçe README), KOSGEB online girişimcilik eğitimi (kurucu alırsa, şahıs şirketi açılınca yol hazır olsun), Workup ve PİLOT çağrıları izlenir, Founder Institute ücretli (karar kurucuda). Başvurular ürün üzerinden yapılır (Ajan Güvencesi ya da WhatsApp CRM ajanı; Launchspace'te geliştirilecek ürün). Her programda önce Türkiye şirketi şartı bakılır (Parallax Delaware LLC).
 
 ## Omurga
 - Omurga işleri ve günlüğü ayrı dosyada: `OMURGA.md` (kurucu kararı 2026-11-22: bu dosya yapılacaklar, `OMURGA.md` nihai hedef).
