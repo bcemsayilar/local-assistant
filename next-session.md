@@ -1,32 +1,35 @@
-# Next Session - Devir Notu (güncel: 2026-12-10 kapanış)
+# Next Session - Devir Notu (güncel: 2026-12-10 ikinci kapanış)
 
 Önce `~/.claude/CLAUDE.md`, sonra `~/Desktop/Parallax Technologies LLC/General App Guidlines/session-organization.md`; servise dokunmadan önce `service-access.md`. Açık işler `TODO.md`'de, nihai hedef ve günlük `OMURGA.md`'de.
 
 ## Oturumun ilk işi
 
-1. **Market Pro günlük turu düştü:** 10 Aralık 08:00 turu Lambda `market-plus-poc`'ta `ajanlar/uzmanlar.py` web ajanında `JSONDecodeError: Expecting ',' delimiter` ile hata verdi (CloudWatch `/aws/lambda/market-plus-poc`). Model çıktısının JSON ayrıştırması sağlamlaştırılır, tur elle çalıştırılıp doğrulanır. Demo Continental'de açılırsa veri bayat görünmesin.
-2. **Avukat cevapları:** beş büroya (Şir, Günay Erdoğan, MG Hukuk, Gün + Partners, Moroğlu Arseven) 10 Aralık 16:41 ile 17:05 arası colimantr@proton.me'den anonim ücret sorusu gitti. Gelen kutusu Mac Pro'da Safari Personal profilinde açık Proton sekmesinde (bin/mail bu adresi okumuyor, Bridge yok); okumak için Safari `do JavaScript` çalışıyor. Cevaplar ücret ve kapsamla karşılaştırılır. Kurucu kuralı: kimlik ve belge ancak gizlilik anlaşmasından sonra, çıkar çatışması kontrolü büroların işi. Metin `continental-yelda/avukat-sorusu-2026-12-10.txt`.
-3. **Hasat "geri alınan öğe telefonda duruyor" şikayeti:** kurucu bir daha "duruyor" derse Air `~/android-agent/web/sohbet-iz.jsonl` (benburakcem-buraksayilar sohbetinin API'deki mesaj kimlikleri, ig-poll her 5 dakikada, değişince satır) ekran görüntüsünün saatiyle karşılaştırılır. API öğeyi görüyorsa geri alma tutmamış, görmüyorsa ayrışma cihazda. Kayıt `parallax-content/shared/harvest/SORUN-GUNLUGU.md` 2026-12-10. Kurucu "önbellek" açıklamasını sert reddetti; kanıtsız hipotez söylenmez.
+1. **Ayberk birebiri (11 Aralık 18:00 TSİ, Teams):** hazırlık notu `~/Desktop/Business/Peakup Belgeler/birebir-ayberk-2026-12-11.md` (dayanak: Temmuz 2026 performans sunumu, Ebru Tuncay'ın OneDrive'ında "Burak Cem Sayılar - Performans Görüşmesi Temmuz 2026.pptx", M365 `sharepoint_search` ile bulunur). Görüşmeden sonra kurucunun aktardığı cevaplar ve aksiyon notun "Görüşmeden sonra" bölümüne yazılır; özet maili taslağı istenirse hazırlanır.
+2. **Avukat cevapları (Proton, `https://mail.proton.me/u/2/`, Mac Pro Safari Personal profili):** Şir cevap verdi (kimlik açıklanmadan görüşmüyor), 10 Aralık'ta "önce ücret, gerekli bilgiyi paylaşırız" cevabı gitti, Sent'te doğrulandı. Günay Erdoğan, MG Hukuk, Gün + Partners, Moroğlu Arseven'den cevap yok. Kurucu dersi: gönderilecek metne kurucunun söylemediği gerekçe eklenmez (Şir mailine "çıkar çatışması" cümlesi eklendi, kurucu "saçma olmuş" dedi). Kayıt `continental-yelda/gunluk.md`.
+3. **Hasat "geri alınan öğe telefonda duruyor":** kurucu tekrar derse Air `~/android-agent/web/sohbet-iz.jsonl` ekran görüntüsü saatiyle karşılaştırılır; kanıtsız hipotez söylenmez. Kayıt `parallax-content/shared/harvest/SORUN-GUNLUGU.md` 2026-12-10.
 
 ## Doğrulanmış durum (10 Aralık)
 
-- **Continental:** Yelda telefonu, ContiTech'in Lone Star'a satışı (kapanış bekliyor, Yelda'nın birimi o tarafta), vergi (hizmet ihracatı indirimi %100, bitiş tarihi yok, 43 bin avrodan net yaklaşık 40 ile 42 bin), KOSGEB yönergesi (eğitim başvurudan önce, kuruluştan önce değil; performans desteği 4/b prim günü ister, PEAKUP'tayken tutmaz) hepsi `continental-yelda/gunluk.md` 2026-12-10 ve README'de. Kurucu Market Pro git geçmişinin saatlerinin değiştirilmesini istedi, yapılmadı (delil karartma); 18 commit'in 2'si mesai saatinde.
-- **ig-otomasyon kalıcı arşiv:** Stream ve `ig-otomasyon-arsiv` Lambda canlı, TTL yolu gerçek veriyle doğrulandı; gizlilik politikası 1.7 parallaxtechnologies.net'te güncel. Silme yalnız kurucunun doğrudan komutuyla (hafıza `silme-yalniz-kurucu-komutuyla`).
-- **Atölye reklamı** 10 Aralık 16:00'da self-branding tarafından durduruldu (79,93 dolar, satış 0). Huni verisi `parallax-content/reklamlar/benburakcem/2026-12_atolye/analiz/huni.json` (git dışı), üretici `huni_cikar.py` aynı klasörde. Bulgu: reklamdan gelenlere fiyat ilk mesajda gidiyordu.
-- **Mac Pro:** 10 Aralık 00:57'de uykudan uyanırken AOP firmware paniği; Syncthing bu yüzden kapalı kaldı, 13:35'te `brew services start syncthing` ile açıldı. Yeniden başlatmadan sonra Syncthing kontrol edilmeli.
+- **Market Pro** günlük tur hatası düzeltildi (JSON yeniden deneme ve ajan izolasyonu, marketing-intel-poc aac65cb, push edildi); elle tur `{"ok": true}`, "AJAN HATASI" logu yok. Ertesi sabah 08:00 turunun logu bir kez bakılmaya değer.
+- **ig-otomasyon:** atölye kartı yeni sıcak metinle ("Selam 🙋🏻‍♂️ ...") ve huni "sen" hitabıyla canlı (558cf49, dev, push edildi); reklam kapalı olduğu için gerçek DM'le doğrulanmadı. `test_huni_zorlan` değişiklikten önce de kırıktı. `kurallar/` altındaki commit'lenmemiş dosyalar başka oturumun.
+- **Hazır soru vakası:** 5 vakanın hepsi 4 Aralık 00:07 ile 01:13 arası, düzeltme f5228e7 01:17'de; sonrası temiz. Çift fiyat: Meta buz kırıcı cevabı da fiyat içeriyor, karar self-branding'de (BULGULAR a9b3378f).
+- **Syncthing:** Pro'da `project-benburakcem-ai` klasörü sembolik bağ yerine gerçek yola (`parallax-content/reel-fabrikasi`) alındı, izleyici çalışıyor (yeni dosya 6 sn'de indekste). Air'de eski yolunda ayrı klasör kalır (air-orkestrator kararı). Kural GAG `home-server-syncthing.md`'de.
+- **reel-fabrikasi birleşmesi** sonrası global `CLAUDE.md`, GAG ve local-assistant atıfları güncellendi; `bin/secrets` servis adları bilerek dokunulmadı.
+- **Notion yedeği** `~/ObsidianVault/_notion-yedek/2026-12-10/`; 191 görsel eksik (indirme ucu kapalıydı).
+- **Claude for Startups** yeni taslak `~/Desktop/calisma/claude-basvuru/basvuru-taslagi-2026-12-10.txt`; eksik: resmi sayfada uygunluk, Console Usage ve Max fatura görüntüleri.
+- **Mac Pro:** 10 Aralık AOP firmware paniği; yeniden başlatmadan sonra Syncthing kontrol edilir.
 
 ## Kurucu kararı bekleyenler
 
-- macOS Sequoia 15.8.3 güncellemesi (panik bir hafta içinde tekrarlarsa Apple Diagnostics).
-- Test kaydı `HUNI#arsivtest#arsivtest` silinsin mi (yalnız kurucu komutuyla).
-- PEAKUP iş sözleşmesi kurucudan gelecek; avukat seçilince ona gider.
-- Demo erişiminin kapatılma zamanı.
+- Avukata kimlik ve işveren adı verilip verilmeyeceği (Şir şart koşuyor; kurucu kuralı NDA sonrası).
+- macOS Sequoia 15.8.3 güncellemesi; test kaydı `HUNI#arsivtest#arsivtest` silinsin mi (yalnız kurucu komutuyla); demo erişiminin kapatılma zamanı.
+- parallax-content'te push bekleyen commit'ler (çoğu self-branding'in, biri bu oturumun a9b3378f); push kurucunun sözüyle.
 
 ## Cevap beklenenler
 
-Beş avukat bürosu (Proton), Yelda ve Philipp (yöneticisinin onayı, Noel öncesi kısa görüşme tarihi). Önceki listeden açık kalabilenler: Pomerol, BLS, konsolosluk, UGE, SGK, Ecem (ChatPlace), Gökhan abi, Apple (As Shot), TikTok Publisher incelemesi, LinkedIn Community Management API onayı.
+Dört avukat bürosu, Yelda ve Philipp, Gökhan abiye dönüş (kurucu isterse teşekkür ve seviye sorusu taslağı). Önceki listeden: Pomerol, BLS, konsolosluk, UGE, SGK, Ecem (ChatPlace), Apple (As Shot), TikTok Publisher incelemesi, LinkedIn Community Management API.
 
 ## Diğer oturumlarda
 
-- self-branding: atölye reklamı analizi (`analiz/BULGULAR.md`); ek huni kesiti isterse local-assistant çıkarır, yalnız okuma.
-- parallax-content'te başka oturumlardan kalan commit'lenmemiş dosyalar var (analiz, refs, hasat kayıtları); bu oturumun değil.
+- self-branding: atölye reklamı analizi ve buz kırıcı fiyat kararı; parallax-content'teki commit'lenmemiş dosyalar onun.
+- air-orkestrator: Air'deki `project-benburakcem-ai` klasörü kararı verildi, açık istek yok.
