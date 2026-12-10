@@ -8,6 +8,8 @@
 2. **Avukat cevapları (Proton, `https://mail.proton.me/u/2/`, Mac Pro Safari Personal profili):** Şir kapandı (ikinci cevabı "bu şekilde ilerleyemeyiz", kurucu 11 Aralık 00:02'de sert cevap verdi; kayıt `gunluk.md`). Günay Erdoğan, MG Hukuk, Gün + Partners, Moroğlu Arseven'den cevap yok. Kurucu dersi: gönderilecek metne kurucunun söylemediği gerekçe eklenmez (Şir mailine "çıkar çatışması" cümlesi eklendi, kurucu "saçma olmuş" dedi). Kayıt `continental-yelda/gunluk.md`.
 3. **Hasat "geri alınan öğe telefonda duruyor":** kurucu tekrar derse Air `~/android-agent/web/sohbet-iz.jsonl` ekran görüntüsü saatiyle karşılaştırılır; kanıtsız hipotez söylenmez. Kayıt `parallax-content/shared/harvest/SORUN-GUNLUGU.md` 2026-12-10.
 
+4. **Medine Karaman (Panda Alüminyum, medine.karaman@pandaalu.com.tr), pazartesi 14 Aralık 16:00:** benburakcem DM'inden geldi, şirket çapında yapay zeka dönüşümü istiyor. Kurucu sabah karar verecek: PEAKUP'a mı götürülür, kendi adına eğitim mi; davet hangi hesaptan (Meet ya da Teams). Karar gelince davet gönderilir ve soru listesi hazırlanır. Şirket özeti: Ankara yassı alüminyum, 250 kişi, 2024 hasılat 4,4 milyar TL, ihracat %75 ile 80, halka arz taslakta. LinkedIn bulunamadı.
+
 ## Doğrulanmış durum (10 Aralık)
 
 - **Market Pro** günlük tur hatası düzeltildi (JSON yeniden deneme ve ajan izolasyonu, marketing-intel-poc aac65cb, push edildi); elle tur `{"ok": true}`, "AJAN HATASI" logu yok. Ertesi sabah 08:00 turunun logu bir kez bakılmaya değer.
