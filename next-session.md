@@ -5,7 +5,7 @@
 ## Oturumun ilk işi
 
 1. **Ayberk birebiri (11 Aralık 18:00 TSİ, Teams):** hazırlık notu `~/Desktop/Business/Peakup Belgeler/birebir-ayberk-2026-12-11.md` (dayanak: Temmuz 2026 performans sunumu, Ebru Tuncay'ın OneDrive'ında "Burak Cem Sayılar - Performans Görüşmesi Temmuz 2026.pptx", M365 `sharepoint_search` ile bulunur). Görüşmeden sonra kurucunun aktardığı cevaplar ve aksiyon notun "Görüşmeden sonra" bölümüne yazılır; özet maili taslağı istenirse hazırlanır.
-2. **Avukat cevapları (Proton, `https://mail.proton.me/u/2/`, Mac Pro Safari Personal profili):** Şir cevap verdi (kimlik açıklanmadan görüşmüyor), 10 Aralık'ta "önce ücret, gerekli bilgiyi paylaşırız" cevabı gitti, Sent'te doğrulandı. Günay Erdoğan, MG Hukuk, Gün + Partners, Moroğlu Arseven'den cevap yok. Kurucu dersi: gönderilecek metne kurucunun söylemediği gerekçe eklenmez (Şir mailine "çıkar çatışması" cümlesi eklendi, kurucu "saçma olmuş" dedi). Kayıt `continental-yelda/gunluk.md`.
+2. **Avukat cevapları (Proton, `https://mail.proton.me/u/2/`, Mac Pro Safari Personal profili):** Şir kapandı (ikinci cevabı "bu şekilde ilerleyemeyiz", kurucu 11 Aralık 00:02'de sert cevap verdi; kayıt `gunluk.md`). Günay Erdoğan, MG Hukuk, Gün + Partners, Moroğlu Arseven'den cevap yok. Kurucu dersi: gönderilecek metne kurucunun söylemediği gerekçe eklenmez (Şir mailine "çıkar çatışması" cümlesi eklendi, kurucu "saçma olmuş" dedi). Kayıt `continental-yelda/gunluk.md`.
 3. **Hasat "geri alınan öğe telefonda duruyor":** kurucu tekrar derse Air `~/android-agent/web/sohbet-iz.jsonl` ekran görüntüsü saatiyle karşılaştırılır; kanıtsız hipotez söylenmez. Kayıt `parallax-content/shared/harvest/SORUN-GUNLUGU.md` 2026-12-10.
 
 ## Doğrulanmış durum (10 Aralık)
