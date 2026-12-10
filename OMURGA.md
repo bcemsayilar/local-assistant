@@ -6,7 +6,7 @@ Biçim: "Şu anki hedef" tek hedeftir ve ölçüsüyle yazılır; "Günlük" tar
 
 ## Şu anki hedef
 
-Atölye (12 Aralık, 10 ödeme) kurucu kararıyla 2026-11-25'te self-branding'e devredildi: hedef, ölçü, eğitim sayfası ve ilk ücretli teklif maddeleri `~/Mac-Projects/project-benburakcem-ai/docs/TODO.md` "Atölye" bölümünde. local-assistant yalnız self-branding isteyince web sayfası ve DM otomasyonu işlerinde yardım eder. Yeni omurga hedefi kurucu koyunca buraya yazılır.
+Atölye (12 Aralık, 10 ödeme) kurucu kararıyla 2026-11-25'te self-branding'e devredildi: hedef, ölçü, eğitim sayfası ve ilk ücretli teklif maddeleri `~/Mac-Projects/parallax-content/reel-fabrikasi/docs/TODO.md` "Atölye" bölümünde. local-assistant yalnız self-branding isteyince web sayfası ve DM otomasyonu işlerinde yardım eder. Yeni omurga hedefi kurucu koyunca buraya yazılır.
 
 ## Günlük
 
@@ -20,14 +20,14 @@ Atölye (12 Aralık, 10 ödeme) kurucu kararıyla 2026-11-25'te self-branding'e 
 - Atölye sayfası ölçümü ve takip mesajı CANLI (kurucu kararı): ek karttaki link kişiye özel rastgele kodla (`?z=`) `/egitim`'e gider; sayfa süre, kaydırma, görülen bölüm ve tıklamayı yazar (cemsayilar-site 60bf26d, `/api/z` ile ig-otomasyon'a). Sayfada 45 saniye kalan ve ödeme butonuna basmayan kişiye 30 dakika sonra, son 15 mesajı okuyan karar katmanı uygun görürse tek mesaj: "Merhaba 🙋🏻‍♂️ Atölye sayfasını inceleyebildiniz mi? Aklınıza takılan bir soru ya da size uymayan bir nokta varsa yazın, birlikte bakalım." (ig-otomasyon 491d794, `lambda/huni.py` SAYFA_*). Cevap Telegram'a düşer. Rapor `tools/ek_rapor.py` kişi başına sayfa süresini gösterir. Aydınlatma metni `cemsayilar.com/gizlilik/`. Ölçüm bu tarihten sonraki tıklamalar için; önceki 14 tıklayanın sayfa verisi yok.
 - Ölçüm (24 Kasım): ek kart 71 kişiye gitti, 14'ü tıkladı (yüzde 20), kimse yazmadı; Stripe'ta 0 ödeme, 8 ödeme oturumu (hepsi 18-19 Kasım, süresi dolmuş), 19 Kasım'dan beri ödeme sayfası açılmadı.
 - Soğuk kanal (kurucu, self-branding üzerinden): Instagram soğuk DM'i yine yok; e-posta toplama ya da LinkedIn. LinkedIn'de küçük başlandı (şu an Microsoft içeriği); bu hafta Instagram'daki gibi bir Claude içeriği denenecek. Kanal ve sayı kararı kurucuda.
-- YouTube 1. ve 2. bölüm hazır (self-branding, `project-benburakcem-ai/posts/2026-11-24_benburakcem-youtube-bolum-1-2/`), "-yoz" düzeltmesi ve render sonrası 9 Aralık öncesi yayın; tek çağrı `/egitim` (local-assistant omurga cevabı).
+- YouTube 1. ve 2. bölüm hazır (self-branding, `parallax-content/reel-fabrikasi/posts/2026-11-24_benburakcem-youtube-bolum-1-2/`), "-yoz" düzeltmesi ve render sonrası 9 Aralık öncesi yayın; tek çağrı `/egitim` (local-assistant omurga cevabı).
 
 ### 2026-11-23
 - Birebir eğitim broşürleri `~/Mac-Projects/egitim/` altına taşındı (kurucu: freelance değil, omurga). Beşinci broşür "Yayın öncesi teknik analiz" (60 dakika; ücret 150 USD varsayıldı, kurucu teyidi bekliyor). İlk aday: Ümid Filiz (@umidfilizz, 23 Kasım DM: beş aylık uygulamasını yayına almak üzere, yardım istiyor); cevabı kurucu yazacak, taslak verildi.
 - Ek kart tıklaması kişi kimliğiyle sayılıyor (`ig-otomasyon/tools/ek_rapor.py`); 23 Kasım 16:22'den önceki 16 kartın tıklaması sayılmadı. Birkaç gün sonra tıklayanların özeti çıkarılacak.
 - "En çok nerede zorlanıyorsunuz" takip sorusu 2026-11-24'te canlı (kurucu kararı: gündüz biten sohbete 2 saat sonra, 22'yi geçerse sabah 10, gece bitene 12 saat sonra; son 15 mesajı okuyan karar katmanı; cevap Telegram'a). Gelen cevaplar ödeyen kullanıcıya giden ürünün girdisi.
 - Ek kart AÇILDI (kurucu onayı self-branding üzerinden: "DM'e kartımızı ekle"). Metin: "Rehberin elinde, kolay gelsin. Bir not bırakayım: 12 Aralık Cumartesi 90 dakikalık canlı bir atölye yapıyorum, en fazla 20 kişi. Kod bilmeden bir uygulama fikrini girişten ödemeye ve yayına kadar birlikte götürüyoruz. Son kayıt 9 Aralık." Buton "Atölyeye göz at", link `/egitim`, son gün 9 Aralık, kişi başına bir kez. Olay adı `ek_kart` (`oto.py log benburakcem`).
-- Duyuru reeli ve story dizisi: kurucu "önce ötekileri halledelim" dedi, self-branding TODO'sunda (`project-benburakcem-ai/docs/TODO.md`). Açık kararlar kurucuda: kendisi mi çeker, klon ses mi; 6. cümlenin revizyonu. Değer reeli metni yazılmadı.
+- Duyuru reeli ve story dizisi: kurucu "önce ötekileri halledelim" dedi, self-branding TODO'sunda (`parallax-content/reel-fabrikasi/docs/TODO.md`). Açık kararlar kurucuda: kendisi mi çeker, klon ses mi; 6. cümlenin revizyonu. Değer reeli metni yazılmadı.
 - Kurucu kararı: dağıtımda üç kanal. (1) Duyuru reeli ve (3) story dizisi self-branding'e brief'le gitti (reel için tek açık karar kurucuda: kendisi mi çeker, klon ses mi). (2) Sıcak DM mevcut huninin içinden: @benburakcem'in her rehber tesliminden sonra kişi başına bir kez ve 9 Aralık'a kadar tek ek kart; mekanizma `ig-otomasyon` 974dcd9 ile canlıda ve kapalı, metni self-branding yazıp kurucu onaylayınca açılır (DynamoDB `ACC#<hesap>` / `EK`). Soğuk Instagram DM'i yapılmayacak.
 
 ### 2026-11-22
