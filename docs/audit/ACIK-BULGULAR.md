@@ -21,17 +21,16 @@ Madde biçimi: başlık satırında numara, ciddiyet ve tür (yarım iş, kopya,
 
 **Bu gece kapatılanlar (sicile girmedi):** as-shot ve onscript push edildi, notları ve STATUS güncellendi (app-fabrikasi, local-assistant kararı); gece yedeği artık as-shot ve onscript git paketlerini alıyor, yeniden kurulabilir ios venv ve wda-build yedekten çıktı (local-assistant aa812ed); ev sunucusu belgesine VNC için SSH tüneli yolu yazıldı (80fdbba); ig-otomasyon'un yalnız DynamoDB'de duran 35 canlı kuralı dosyaya döküldü, git dışındaki beş kural dosyası commit'lendi, tabloda zaman içi kurtarma (PITR) açıldı, huni durumu iki belgede canlıya göre düzeltildi (ig-otomasyon 07de9c5); local-assistant TODO ve next-session'daki "incelemede" satırları düzeltildi.
 
-**Sayılar (2026-11-18).** 28 açık bulgu: 4 yüksek (S-39, S-42, S-67, S-68), 22 orta (S-44 ile S-48, S-50 ile S-52, S-54 ile S-64, S-69, S-71, S-72), 2 düşük toplu (S-65, S-66). Kritik yok. 2026-11-18 kapanışında S-41, S-43, S-53, S-70 ve S-49 silindi. S-40 numarası gece içinde açılıp kapanan bir bulguya aitti (as-shot ve onscript yedeği), yeniden kullanılmaz.
+**Sayılar (2026-12-12).** 26 açık bulgu: 2 yüksek (S-42, S-67), 22 orta (S-44 ile S-48, S-50 ile S-52, S-54 ile S-64, S-69, S-71, S-72), 2 düşük toplu (S-65, S-66). Kritik yok. 2026-11-18 kapanışında S-41, S-43, S-53, S-70 ve S-49 silindi. S-40 numarası gece içinde açılıp kapanan bir bulguya aitti (as-shot ve onscript yedeği), yeniden kullanılmaz.
 
 **Elzem sıralama (etkiye göre):**
-1. S-68: Air'de AWS yönetici anahtarı (`parallax-cli`) ve bütün SSM parametrelerini okuyan ops anahtarı, FileVault kapalı.
-2. S-42: üretim medyasının yedeği (kurucu erteledi).
-3. S-39: Air'in güç ve batarya kontrolü.
-4. S-59: Air loglarında bot token'ı açık metin (mod 644).
-5. S-67: dakikada bir tam tablo taraması; düzeltme dev dalında, deploy bekliyor.
-6. S-64 ve S-54: açıkta duran ve ikilideki anahtarlar.
-7. (S-60 watercleaner'a devredildi, 2026-11-25)
-8. S-46: Mac Pro diski ve Çöp.
+1. S-42: üretim medyasının yedeği (kurucu erteledi; 2026-12-12 ölçümü: reel-fabrikasi `posts/` 54 GB, Time Machine yok, iCloud'da değil).
+2. S-67: dakikada bir tam tablo taraması; düzeltme dev dalında, deploy bekliyor.
+3. S-64 ve S-54: açıkta duran ve ikilideki anahtarlar.
+4. (S-60 watercleaner'a devredildi, 2026-11-25)
+5. S-46: Mac Pro diski ve Çöp.
+
+**Kurucu kararı 2026-12-12:** S-68 (Air'deki AWS yönetici anahtarı, FileVault kapalı) riski kabul edildi, öyle kalacak; S-39 (Air güç durumu) yolunda, kapandı; Air loglarındaki Telegram bot token'ı riski 2026-11-11'de kabul edilmişti, elzem listesinden çıktı.
 
 **Kurucu kararları (2026-11-17; soru dosyası cevaplar buraya işlenince silindi, tam metin git geçmişinde 699d853):**
 1. S-38: kapandı (2026-11-17): boş toplama geçersiz sayılıyor, hata air-orkestrator'a istek olarak düşüyor, kapılar yalnız değerlendirmesi olan klasörü tur sayıyor, VidBerry kapısı olgun reel ve bekleyen kuyruk yokken analiz ve durdurmayı atlıyor. Gerçek bir hata gecesiyle henüz sınanmadı.
@@ -44,14 +43,6 @@ Madde biçimi: başlık satırında numara, ciddiyet ve tür (yarım iş, kopya,
 9. S-72: AWS kredisinin bitişi Ağustos 2028 (kurucu beyanı); bakiye hâlâ kayıtlı değil.
 
 ## Bulgular
-
-### S-39 · yüksek · risk · Air plansız yeniden başladı, canlı servisler tek makinede
-- Kanıt: Air `/Library/Logs/DiagnosticReports/ResetCounter-2026-11-16-012214.diag` "Boot faults: rst uv,vdd_boost_uvlo timeout"; batarya 838 döngü, yüzde 82; 01:10 TikTok yayın koşusu loga hiç düşmedi; 27 zamanlayıcı otomatik girişle geri geldi. Aynı gün pil yüzde 9'a kadar düşmüştü (local-assistant oturum kaydı, şarj izleme).
-- Etki: canlı Pillowtale ses sunucusu, tünel, bot ve gece yayınları aynı makinede; güç sorunu tekrarlarsa hepsi birlikte durur.
-- Öneri: adaptör, kablo ve bataryanın fiziksel kontrolü; canlı kullanıcıya hizmet veren servisin (Pillowtale ses) Air dışına alınması değerlendirilsin.
-- Kurucu kararı: evet.
-- İlk görülme: 2026-11-16 gece denetimi (Air ajanı).
-- Durum 2026-11-18: Air 2026-11-16 01:22'den beri yeniden başlamadı (`last reboot`, yeni ResetCounter yok); 30 W adaptör bağlı, pil yüzde 80 ve şarj etmiyor, 838 döngü, kapasite yüzde 82, durum Normal. Pillowtale ASC'de hiç yayına girmedi (REJECTED) ve 2026-11-17'de kapandı, yani Air'deki ses sunucusunun canlı kullanıcısı yok. Takıldığı yer: fiziksel kontrol kurucuda. Sonraki adım: kurucu adaptörü ve kabloyu bir kez fiziksel kontrol eder; power bank bağlanmadan plansız açılış tekrarlamazsa madde kapanır.
 
 ### S-42 · yüksek · risk · Üretim medyası tek kopya, yedek yok
 - Kanıt: Mac Pro `tmutil destinationinfo` "No destinations configured"; `project-benburakcem-ai` medyası Pro'da 29 GB, Air kopyası 0,9 GB (Air `.stignore` medyayı almıyor); `parallax-content/reel-fabrikasi/CLAUDE.md:46` "assets-local Syncthing ile Air'de de" diyor, Air'de `assets-local/taban` 8 KB; `CLAUDE.md:91` "yedek durumu NEXT-SESSION'da" diyor, orada yok. Ham taban çekimleri iCloud'lu `Self Branding/b-roll/video` içinde, yayınlananların platform kopyası var.
@@ -220,16 +211,6 @@ Madde biçimi: başlık satırında numara, ciddiyet ve tür (yarım iş, kopya,
 - Kurucu kararı: hayır.
 - İlk görülme: 2026-11-16 gece denetimi (AWS ajanı).
 - Durum 2026-11-18: düzeltme yazıldı, deploy edilmedi: ig-otomasyon `dev` 48c7c8f (`meta_items` hesap listesini tek öğeden okur, liste yoksa ya da haftalık `refresh_tokens` çağırınca tarar ve listeyi yeniden yazar; `/callback` ve `oto.py hesap-ekle` listeye ekler). Yeni `tests/test_meta_index.py` 12 kontrolün 12'sini geçti (60 çağrıda tarama sıfır), mevcut beş test dosyası da geçti. Canlıda Scan sürüyor. Takıldığı yer: canlıya alma bu denetimin dışında. Sonraki adım: local-assistant `deploy.sh` ile dağıtır; ilk dakikalık koşudan sonra DynamoDB'de `pk INDEX` öğesini ve `retry_worker` loglarını, bir hafta sonra Cost Explorer okuma birimini kontrol eder.
-
-### S-68 · yüksek · risk · Air'deki AWS anahtarı bütün gizli parametreleri okuyabiliyor
-- Kanıt: IAM `ig-otomasyon-ops` politikasında `ssm:GetParameter` kaynağı `parameter/*`; SSM'de `/ig-otomasyon/anthropic-key`, `gemini-key`, `telegram-token`, `dash-secret` duruyor; README anahtarı "token okuma" diye tarif ediyor ve "S3 tmp yazma yetkisi yok" diyor, politikada `s3:PutObject tmp/*` var. Air'in diski şifresiz (FileVault kapalı).
-- Etki: Air ele geçerse Anthropic, Gemini ve Telegram anahtarları okunur.
-- Öneri: politika `/ig-otomasyon/token/*` ile sınırlansın (önce Air'de bu anahtarla başka parametre okuyan betik var mı bakılsın); README düzeltilsin.
-- Kurucu kararı: hayır.
-- İlk görülme: 2026-11-16 gece denetimi (AWS ajanı).
-- Durum 2026-11-18: politika aynen duruyor (`SsmOkuma` kaynağı `arn:aws:ssm:*:573199225040:parameter/*`, yanında `GetParametersByPath`, `DescribeParameters`, S3 `tmp/*` için `PutObject` ve `GetObject`). SSM'de `anthropic-key`, `gemini-key`, `telegram-token`, `telegram-chat`, `dash-secret` ve üç `token/<hesap>` var. Air'in bu anahtarla gerçekten okuduğu: CloudTrail 2026-08-20'den beri `ig-otomasyon-ops` olaylarında yalnız `GetParameter /ig-otomasyon/token/17841422382755013` (102 kez) ve `/ig-otomasyon/token/17841448509552100` (18 kez), bir `DescribeParameters` (2026-10-23) ve bir `GetFunction` (2026-10-24) var; Air betiklerinde (`shared/analiz`, `marketing-agent/kampanyalar`, `ig-otomasyon/tools`, `android-agent/web`) adıyla anılan tek önek `/ig-otomasyon/token/`. Anahtar Air `~/Projects/marketing-agent/.env`, `OTO_CRED` ile `com.parallax.clearwave-reels`, `vidberry-reels`, `reel-analiz` ve `clearwave-analiz` kullanıyor. README düzeltildi (ig-otomasyon 48c7c8f). Daha büyük açık (yeni bulgu, bu maddeye bağlandı): Air kasasındaki `aws.env` yönetici kullanıcı `parallax-cli`'nin anahtarını taşıyor (anahtar kimliğinin son dört hanesi eşleşti, değer okunmadı), FileVault kapalı; bu anahtar Air'de durdukça dar politika Air ele geçince korumaz. Takıldığı yer: IAM yazma ve Air kasası bu denetimin dışında. Sonraki adım: local-assistant aşağıdaki taslağı kurucu onayıyla uygular ve Air'den yönetici anahtarının kaldırılmasını kurucuya sorar.
-  - Taslak (yalnız SSM bölümü değişir, DynamoDB, logs ve S3 bölümleri aynen kalır): `SsmOkuma` ve `SsmListe` yerine tek ifade `{"Sid":"SsmTokenOkuma","Effect":"Allow","Action":["ssm:GetParameter","ssm:GetParameters"],"Resource":"arn:aws:ssm:eu-central-1:573199225040:parameter/ig-otomasyon/token/*"}`. `GetParametersByPath` ve `DescribeParameters` hiçbir Air betiğinde yok, düşer. Uygulama: önce `aws iam get-user-policy --user-name ig-otomasyon-ops --policy-name ig-otomasyon-ops` ile yedek, sonra `aws iam put-user-policy` ile yeni belge.
-  - Test planı: (1) ops anahtarıyla (`OTO_CRED`) `/ig-otomasyon/token/17841422382755013` okunur, değer yazdırılmadan yalnız uzunluğu basılır; (2) aynı anahtarla `/ig-otomasyon/anthropic-key` ve `/ig-otomasyon/telegram-token` `AccessDeniedException` döner; (3) Air'de `~/Projects/ig-otomasyon/oto hesaplar` çalışır; (4) ertesi gece 01:00, 02:45 ve 03:00 işlerinin logları hatasız, CloudTrail'de `ig-otomasyon-ops` için `AccessDenied` yok; (5) sorun çıkarsa yedek belge aynı komutla geri yüklenir.
 
 ### S-69 · orta · verimsizlik · Yönetim oturumunun zorunlu okuması ve şişmiş iş listesi
 - Kanıt: global CLAUDE.md 3.367 kelime (26,8 KB), proje CLAUDE.md 1.252, MEMORY 384, next-session 853, session-organization 2.178, agent-portability 1.087, home-server 2.505, telefon-ajani.md 11.244 kelime: toplam yaklaşık 22.900 kelime; `local-assistant/TODO.md` 38 KB, 46 açık madde (en uzunu 4.289 karakter), en az 10 madde başka oturumların işi; `next-session.md` "madde listesi değil" dediği halde TODO'daki 6 maddeyi tekrarlıyor; TODO'da sahibi ve tetiği olmayan 10 "araştırılacak" ve "tartışılacak" madde; `TODO.md:17` "Gemini kredisi bitik" notu 2026-11-15 commit'iyle (c3fd414) eskidi; `docs/development-log.md` son girdisi 2026-04-05; `CLAUDE.md` "Proje Yapisi" agentrun, bildirim, bin, tiktok-publisher ve tools klasörlerini saymıyor; MEMORY.md'de beş kayıt "Finance Agent" başlığı altında; başka dosyalarda sicilde olmayan S-06 ve S-34 atıfları.
