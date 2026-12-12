@@ -12,7 +12,7 @@
 
 ## Doğrulanmış durum (12 Aralık)
 
-- **Dubai ve Logicom:** Murat Hoca telefonu, 400'den fazla şirkete eğitim için kısmen el sıkışma; kurucu "İspanya komple rafa kalkabilir" dedi. Kayıt `~/Desktop/Business/Peakup Belgeler/ai-strateji-toplantisi-2026-12/notlar.md` "Strateji günlüğü".
+- **Dubai ve Logicom:** Murat Hoca telefonu, 400'den fazla şirkete eğitim için kısmen el sıkışma; kurucu "İspanya komple rafa kalkabilir" dedi. Kayıt `~/Desktop/Business/Peakup Belgeler/strateji-gunlugu.md`.
 - **Claude for Startups:** program kapalı ("current cohort is now full"), kurucu maddeyi kapattı. Taslak `~/Desktop/calisma/claude-basvuru/` altında duruyor.
 - **Notion:** kişisel yazıları Obsidian'a toplama görevi kurucu kararıyla kapandı (12 Aralık); yedek `~/ObsidianVault/_notion-yedek/2026-12-10/`, 191 görsel Notion'da kaldı.
 - **Kartvizitler (Notion, PEAKUP altında):** şirket başına 5 kişi tavanı uygulandı (12 Aralık); sıralama unvan, sonra toplantı sayısı; tavan dışında kalanlar silinmedi, her şirketin tablosunun altında "Diğer katılımcılar" satırında. Unvanların çoğu boş olduğu için sıralama fiilen toplantı sayısına göre.
