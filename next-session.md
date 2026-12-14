@@ -5,12 +5,14 @@
 ## Oturumun ilk işi
 
 1. **Reel medya temizliği ve iCloud arşivi:** brief `docs/brief-reel-medya-temizlik-2026-12-12.md`, kurucu onayı bekliyor; onaydan sonra ajan başlar. iCloud planının 54 GB'a yetip yetmediği kurucuya sorulacak.
-2. **Medine Karaman (Panda Alüminyum), pazartesi 14 Aralık 16:00:** davet me@cemsayilar.com takviminden gitti (Meet `meet.google.com/osu-aqmc-jkq`). PEAKUP'a mı, kendi adına mı kararı açık; görüşme öncesi soru listesi hazırlanır (kim istedi, imzayı kim atar, bütçe, ERP, zaman nereye gidiyor; kişisel ihtiyacı için atölye ya da birebir). Profil: Finans Uzmanı, karar verici değil.
+2. **Medine Karaman (Panda Alüminyum):** görüşme 14 Aralık'ta yapıldı, kurucu freelance işi saydı. Kurucu 15 Aralık'ta soruları ve portföyü e-postayla gönderecek; local-assistant taslak önerdi (sorular, portföy, üç maliyet yolu), kurucu cevabı bekleniyor. Kayıtlar `~/Desktop/Freelance Projects/Project Directory/panda-aluminyum/`.
 3. **Ayberk birebiri sonrası kurucunun işleri:** adaptasyon için ekipten iki kişi seçmek, Yahya ile ajan güvenliği ürünü, Fulya Hanım ve mali müşavir görüşmesi. Ayrıntı `~/Desktop/Business/Peakup Belgeler/birebir-ayberk-2026-12-11.md` "Görüşmeden sonra". Ayberk 25 Aralık'ta Kadircan Bey'le bulut ve Anthropic ortaklığı gösterimi ayarlayabilir. 12 Aralık: kurucu ve Ayberk yapıyı onay beklemeden kurma kararı aldı, bu hafta birlikte nereden başlanacağını konuşacaklar; Yıldız vibe coding ve Pegasus olayları `~/Desktop/Business/Peakup Belgeler/strateji-gunlugu.md`.
 4. **Continental mutabakatı:** dört büro olumlu dönmedi (biri 15.000 TL + KDV). Kurucu iş sözleşmesini Fulya Hanım'dan isteyecek; avukat arkadaş Kerem ile 12 Aralık'ta konuştu (özet günlükte, Kerem fikri mülkiyette uzman değil); sözleşme gelince rekabet ve hizmet buluşu maddeleri çıkarılır. local-assistant görüşü: Kadircan Bey'e belgesiz ve "kararınız benim kararımı etkiler" cümlesiyle gidilmez. Kayıt `continental-yelda/gunluk.md`.
 5. **Hasat:** "OGE YOK" atlama değişikliği (`~/android-agent/ios/bc-auto.py`) atlama kümesini ekran etiketiyle tutuyor; aynı etiketli ("burak cem You sent a post") başka öğeler yanlışlıkla atlanabilir. 12 Aralık gece turunun logunda (Air `~/android-agent/web/ig-temizlik.log`) "ATLANDI OGE YOK" satırları ve sohbet sonu sayıları kontrol edilir; sorun varsa kısa koda göre düzeltme air-orkestrator'a istek olarak gider. 17 Pro 11 Aralık 22:40 civarı USB'ye geri geldi.
 
 ## Doğrulanmış durum (12 Aralık)
+
+- **Market Pro demosu kapalı (14 Aralık, kurucu kararı):** ana bağlantının bitişi 2026-12-13, sayfa ve video "Request access from your admin to use this demo" uyarısı gösteriyor, talep formu kaldırıldı. Son ziyaret 10 Aralık, Continental (ContiTech) IP'sinden üç oturum ve iki video açılışı. Yeniden açmak `marketing-intel-poc/aws/erisim.py bitis yok`.
 
 - **Dubai ve Logicom:** Murat Hoca telefonu, 400'den fazla şirkete eğitim için kısmen el sıkışma; kurucu "İspanya komple rafa kalkabilir" dedi. Kayıt `~/Desktop/Business/Peakup Belgeler/strateji-gunlugu.md`.
 - **Claude for Startups:** program kapalı ("current cohort is now full"), kurucu maddeyi kapattı. Taslak `~/Desktop/calisma/claude-basvuru/` altında duruyor.
@@ -23,7 +25,6 @@
 ## Kurucu kararı bekleyenler
 
 - Reel temizlik brief onayı ve iCloud kotası.
-- Medine görüşmesinin çerçevesi.
 - "Why Anthropic" metninin yeniden yazımı (Gökhan abi geri bildirimi: "neden OpenAI değil de Anthropic"; local-assistant önerisi sohbette: kuşak paragrafı çıkar, Claude'un Microsoft 365 Copilot içindeki yeri ve PEAKUP'ta Anthropic ortaklığı savunusu kanıt olarak).
 - macOS Sequoia 15.8.3 güncellemesi; test kaydı `HUNI#arsivtest#arsivtest` silinsin mi (yalnız kurucu komutuyla).
 - parallax-content'te push bekleyen commit'ler; local-assistant commit'leri de push edilmedi. Push kurucunun sözüyle.
