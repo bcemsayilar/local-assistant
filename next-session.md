@@ -25,13 +25,12 @@
 ## Kurucu kararı bekleyenler
 
 - Reel temizlik brief onayı ve iCloud kotası.
-- "Why Anthropic" metninin yeniden yazımı (Gökhan abi geri bildirimi: "neden OpenAI değil de Anthropic"; local-assistant önerisi sohbette: kuşak paragrafı çıkar, Claude'un Microsoft 365 Copilot içindeki yeri ve PEAKUP'ta Anthropic ortaklığı savunusu kanıt olarak).
-- macOS Sequoia 15.8.3 güncellemesi; test kaydı `HUNI#arsivtest#arsivtest` silinsin mi (yalnız kurucu komutuyla).
+- macOS Sequoia 15.8.3 güncellemesi.
 - parallax-content'te push bekleyen commit'ler; local-assistant commit'leri de push edilmedi. Push kurucunun sözüyle.
 
 ## Cevap beklenenler
 
-Yelda ve Philipp, Gökhan abiye dönüş. Önceki listeden: Pomerol, BLS, konsolosluk, UGE, SGK, Ecem (ChatPlace), Apple (As Shot).
+Yelda ve Philipp, Gökhan abinin cevabı (yeni Why Anthropic metni 16 Aralık'ta gitti). Önceki listeden: Pomerol, konsolosluk, UGE, SGK, Ecem (ChatPlace), Apple (As Shot).
 
 ## Diğer oturumlarda
 
