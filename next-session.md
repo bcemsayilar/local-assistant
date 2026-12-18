@@ -5,7 +5,7 @@
 ## Oturumun ilk işi
 
 1. **Hasat devralmasını gece turunda doğrula:** 18 Aralık'ta eklenen `devral()` adımı (`parallax-content/shared/harvest/ig-temizlik/harita_tur.py`) ilk kez habersiz gece turunda çalışacak. Air `~/android-agent/web/ig-temizlik.log` içinde `DEVRAL` satırlarına, `~/android-agent/web/devral/<tarih>/` çıktısına ve turun sonundaki "sonra {}" satırına bak; kalan öğe varsa `engel` bildirimi gitmiş olmalı. Sonuç `parallax-content/shared/harvest/SORUN-GUNLUGU.md` 2026-12-18 kaydına yazılır. Asıl betik arızası (link kartında basılı tutunca menü açılmıyor, `tx-unsend-bc.py`) düzeltilmedi; kurucuya öneri: birkaç gece devralma sıklığını izle, sık ise betiği düzelt.
-2. **Deniz Tunçalp buluşması 23 Aralık Çarşamba:** soru listesi kurucuya sohbette verildi; buluşmadan sonra çıkanlar `TODO.md` akıl hocası maddesine ve İTÜ Çekirdek başvurusuna (son gün 3 Ocak 2027, `~/Desktop/Parallax Technologies LLC/Mentorluk/README.md`) işlenir.
+2. **Deniz Tunçalp buluşması 23 Aralık Çarşamba:** soru listesi `~/Desktop/Parallax Technologies LLC/Mentorluk/deniz-tuncalp-2026-12-23.md`; buluşmadan sonra çıkanlar `TODO.md` akıl hocası maddesine ve İTÜ Çekirdek başvurusuna (son gün 3 Ocak 2027, `~/Desktop/Parallax Technologies LLC/Mentorluk/README.md`) işlenir.
 
 ## Doğrulanmış durum (18-19 Aralık)
 
