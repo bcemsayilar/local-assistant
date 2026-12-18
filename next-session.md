@@ -23,7 +23,7 @@
 
 ## Cevap beklenenler
 
-- Yelda: üst yönetim işi önce iç ekiple denemek istemiş, Philipp tekrar konuşacak, onay çıkarsa Yelda haber verecek (2026-12-18, `continental-yelda/README.md` Yapılacaklar 1).
+- Yelda: üst yönetim işi önce iç ekiple denemek istemiş, Philipp tekrar konuşacak, onay çıkarsa Yelda haber verecek (2026-12-18). Kurucu haftaya hafta içi (Çarşamba civarı) tek sayfalık özet öneren kısa mesajı atacak; strateji ve taslak `continental-yelda/README.md` Yapılacaklar 1.
 - Gökhan abi: yeni Why Anthropic metnine iki soru (mail junk'a düşebilir, me@cemsayilar.com).
 - Özlem Tiftikçi: kurucu kendisi yazacak. Medine Karaman (Panda Alüminyum): 12 Aralık notunda kurucunun cevabı bekleniyordu, bu oturumda konuşulmadı.
 
