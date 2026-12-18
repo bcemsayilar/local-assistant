@@ -1,38 +1,33 @@
-# Next Session - Devir Notu (güncel: 2026-12-12)
+# Next Session - Devir Notu (güncel: 2026-12-19)
 
 Önce `~/.claude/CLAUDE.md`, sonra `~/Desktop/Parallax Technologies LLC/General App Guidlines/session-organization.md`; servise dokunmadan önce `service-access.md`. Açık işler `TODO.md`'de, nihai hedef ve günlük `OMURGA.md`'de.
 
 ## Oturumun ilk işi
 
-1. **Reel medya temizliği ve iCloud arşivi:** brief `docs/brief-reel-medya-temizlik-2026-12-12.md`, kurucu onayı bekliyor; onaydan sonra ajan başlar. iCloud planının 54 GB'a yetip yetmediği kurucuya sorulacak.
-2. **Medine Karaman (Panda Alüminyum):** görüşme 14 Aralık'ta yapıldı, kurucu freelance işi saydı. Kurucu 15 Aralık'ta soruları ve portföyü e-postayla gönderecek; local-assistant taslak önerdi (sorular, portföy, üç maliyet yolu), kurucu cevabı bekleniyor. Kayıtlar `~/Desktop/Freelance Projects/Project Directory/panda-aluminyum/`.
-3. **Ayberk birebiri sonrası kurucunun işleri:** adaptasyon için ekipten iki kişi seçmek, Yahya ile ajan güvenliği ürünü, Fulya Hanım ve mali müşavir görüşmesi. Ayrıntı `~/Desktop/Business/Peakup Belgeler/birebir-ayberk-2026-12-11.md` "Görüşmeden sonra". Ayberk 25 Aralık'ta Kadircan Bey'le bulut ve Anthropic ortaklığı gösterimi ayarlayabilir. 12 Aralık: kurucu ve Ayberk yapıyı onay beklemeden kurma kararı aldı, bu hafta birlikte nereden başlanacağını konuşacaklar; Yıldız vibe coding ve Pegasus olayları `~/Desktop/Business/Peakup Belgeler/strateji-gunlugu.md`.
-4. **Continental mutabakatı:** dört büro olumlu dönmedi (biri 15.000 TL + KDV). Kurucu iş sözleşmesini Fulya Hanım'dan isteyecek; avukat arkadaş Kerem ile 12 Aralık'ta konuştu (özet günlükte, Kerem fikri mülkiyette uzman değil); sözleşme gelince rekabet ve hizmet buluşu maddeleri çıkarılır. local-assistant görüşü: Kadircan Bey'e belgesiz ve "kararınız benim kararımı etkiler" cümlesiyle gidilmez. Kayıt `continental-yelda/gunluk.md`.
-5. **Hasat:** "OGE YOK" atlama değişikliği (`~/android-agent/ios/bc-auto.py`) atlama kümesini ekran etiketiyle tutuyor; aynı etiketli ("burak cem You sent a post") başka öğeler yanlışlıkla atlanabilir. 12 Aralık gece turunun logunda (Air `~/android-agent/web/ig-temizlik.log`) "ATLANDI OGE YOK" satırları ve sohbet sonu sayıları kontrol edilir; sorun varsa kısa koda göre düzeltme air-orkestrator'a istek olarak gider. 17 Pro 11 Aralık 22:40 civarı USB'ye geri geldi.
+1. **Hasat devralmasını gece turunda doğrula:** 18 Aralık'ta eklenen `devral()` adımı (`parallax-content/shared/harvest/ig-temizlik/harita_tur.py`) ilk kez habersiz gece turunda çalışacak. Air `~/android-agent/web/ig-temizlik.log` içinde `DEVRAL` satırlarına, `~/android-agent/web/devral/<tarih>/` çıktısına ve turun sonundaki "sonra {}" satırına bak; kalan öğe varsa `engel` bildirimi gitmiş olmalı. Sonuç `parallax-content/shared/harvest/SORUN-GUNLUGU.md` 2026-12-18 kaydına yazılır. Asıl betik arızası (link kartında basılı tutunca menü açılmıyor, `tx-unsend-bc.py`) düzeltilmedi; kurucuya öneri: birkaç gece devralma sıklığını izle, sık ise betiği düzelt.
+2. **Deniz Tunçalp buluşması 23 Aralık Çarşamba:** soru listesi kurucuya sohbette verildi; buluşmadan sonra çıkanlar `TODO.md` akıl hocası maddesine ve İTÜ Çekirdek başvurusuna (son gün 3 Ocak 2027, `~/Desktop/Parallax Technologies LLC/Mentorluk/README.md`) işlenir.
 
-## Doğrulanmış durum (12 Aralık)
+## Doğrulanmış durum (18-19 Aralık)
 
-- **Market Pro demosu kapalı (14 Aralık, kurucu kararı):** ana bağlantının bitişi 2026-12-13, sayfa ve video "Request access from your admin to use this demo" uyarısı gösteriyor, talep formu kaldırıldı. Son ziyaret 10 Aralık, Continental (ContiTech) IP'sinden üç oturum ve iki video açılışı. Yeniden açmak `marketing-intel-poc/aws/erisim.py bitis yok`.
-
-- **Dubai ve Logicom:** Murat Hoca telefonu, 400'den fazla şirkete eğitim için kısmen el sıkışma; kurucu "İspanya komple rafa kalkabilir" dedi. Kayıt `~/Desktop/Business/Peakup Belgeler/strateji-gunlugu.md`.
-- **Claude for Startups:** program kapalı ("current cohort is now full"), kurucu maddeyi kapattı. Taslak `~/Desktop/calisma/claude-basvuru/` altında duruyor.
-- **Notion:** kişisel yazıları Obsidian'a toplama görevi kurucu kararıyla kapandı (12 Aralık); yedek `~/ObsidianVault/_notion-yedek/2026-12-10/`, 191 görsel Notion'da kaldı.
-- **Kartvizitler (Notion, PEAKUP altında):** şirket başına 5 kişi tavanı uygulandı (12 Aralık); sıralama unvan, sonra toplantı sayısı; tavan dışında kalanlar silinmedi, her şirketin tablosunun altında "Diğer katılımcılar" satırında. Unvanların çoğu boş olduğu için sıralama fiilen toplantı sayısına göre.
-- **Denetim sicili:** S-39 ve S-68 kurucu kararıyla kapandı, 26 açık bulgu, yüksek olanlar S-42 (medya yedeği, yukarıdaki iş) ve S-67.
-- **Takvim:** me@cemsayilar.com takvimine Mac Pro Safari "Personal" profilinden erişilir (Google Calendar açık oturum). Service account'un takvim yetkisi yok (domain-wide delegation tanımlı değil).
-- **Air:** 11 Aralık akşamı yaklaşık 2 saat ağdan düştü, 19:25 civarı yeniden başladı; 22:20'de geri geldi.
+- **Mixpanel servis hesapları yenilendi:** org BCS (3082335) altında `watercleaner-claude`, `vidberry-claude`, `pillowtale-claude`; eski iki hesap silindi, kasa iki makinede güncel, üç app'in prod ve dev projelerine API 200. VidBerry prod projesinin panel adı "BCS" idi, "VidBerry Prod" yapıldı (ID 3994751 aynı). Clear Wave cluster'ı US; watercleaner oturumu kendi `.env`'ini düzeltti, iOS SDK zaten US'e gidiyor. Ayrıntı `service-access.md` Mixpanel ve `app-registry.md`.
+- **Air Chrome'u ekrandan sürme yöntemi:** Mixpanel işi kurucunun normal Chrome'unda (CDP yok) adres çubuğuna `javascript:void(...)` yazdırarak yapıldı; değer döndüren ifade sayfayı siler, her ifade `void` ile sarılır; veri panoya gerçek Cmd+C ile alınır, sonra pano boşaltılır. `osascript` "click at" Air'de erişilebilirlik izni yok diye çalışmıyor, klavye çalışıyor.
+- **Arsivtest kaydı silindi** (DynamoDB ve S3). **İspanya duraklatıldı** (BLS başvurusu yapılmadı, Dubai netleşene kadar). **Why Anthropic** yeni metni 16 Aralık'ta Gökhan abiye gitti.
+- **Mentorluk araştırması (sohbette verildi, dosyaya yazılmadı):** Türkiye'de genel iş insanı mentorluk topluluğu pratikte yok; EO Accelerator 250 bin ile 1 milyon dolar gelir ister, Endeavor scale-up içindir; MicroMentor ücretsiz ve küresel (Türkiye uygunluğu doğrulanmadı); öneri kurucunun Özlem Hanım, Deniz hoca ve İbrahim abiden ikişer tanıştırma istemesi.
+- **Push:** local-assistant, General App Guidlines, parallax-content (main) ve ig-otomasyon (dev) 19 Aralık'ta push edildi.
 
 ## Kurucu kararı bekleyenler
 
-- Reel temizlik brief onayı ve iCloud kotası.
-- macOS Sequoia 15.8.3 güncellemesi.
-- parallax-content'te push bekleyen commit'ler; local-assistant commit'leri de push edilmedi. Push kurucunun sözüyle.
+- Hasat betiğinin link kartı arızasını düzeltmek mi, devralmayla mı yaşamak (yukarıdaki 1).
+- Continental mutabakatını COO Kadircan Bey ile doğrudan konuşmak (karar açık, `continental-yelda/gunluk.md` 2026-12-11).
+- 12 Aralık notundan, bu oturumda doğrulanmadı: reel medya temizliği brief onayı ve iCloud kotası (`docs/brief-reel-medya-temizlik-2026-12-12.md`), macOS Sequoia 15.8.3 güncellemesi, Ayberk birebiri sonrası kurucunun işleri (`~/Desktop/Business/Peakup Belgeler/birebir-ayberk-2026-12-11.md` "Görüşmeden sonra").
 
 ## Cevap beklenenler
 
-Yelda ve Philipp, Gökhan abinin cevabı (yeni Why Anthropic metni 16 Aralık'ta gitti). Önceki listeden: Pomerol, konsolosluk, UGE, SGK, Ecem (ChatPlace), Apple (As Shot).
+- Yelda: üst yönetim işi önce iç ekiple denemek istemiş, Philipp tekrar konuşacak, onay çıkarsa Yelda haber verecek (2026-12-18, `continental-yelda/README.md` Yapılacaklar 1).
+- Gökhan abi: yeni Why Anthropic metnine iki soru (mail junk'a düşebilir, me@cemsayilar.com).
+- Özlem Tiftikçi: kurucu kendisi yazacak. Medine Karaman (Panda Alüminyum): 12 Aralık notunda kurucunun cevabı bekleniyordu, bu oturumda konuşulmadı.
 
 ## Diğer oturumlarda
 
-- self-branding: atölye reklamı analizi ve buz kırıcı fiyat kararı; parallax-content'teki commit'lenmemiş dosyalar onun.
-- air-orkestrator: 11 Aralık hasat isteği (`20261211-2230-local-assistant.md`) yanıtlandı, atlama değişikliğinin canlı doğrulaması bekleniyor.
+- parallax-content'te diğer oturumların commit'lenmemiş 60 civarı dosyası var (hasat, bekçi, ledger, tek telefon modu satırları dahil); local-assistant dokunmadı.
+- air-orkestrator 18 Aralık 04:33'te Air `~/android-agent/ios/bc-auto.py` ve `bs-auto.py`'yi değiştirdi (boş ekran sınırı, OGEYOK yeniden deneme); Air yerel deposunda commit'lenmedi.
