@@ -4,11 +4,16 @@ Kurucu kararı 2026-11-22: `TODO.md` yapılacaklar listesidir, bu dosya nihai he
 
 Biçim: "Şu anki hedef" tek hedeftir ve ölçüsüyle yazılır; "Günlük" tarihli kayıttır, en yeni en üstte, eski kayıt silinmez; "Omurga işleri" hedefe bağlı açık işlerdir, biten iş buradan silinir.
 
+Bağlı günlükler (her alanın tarihli kaydı kendi yerinde, burada tekrarlanmaz): PEAKUP içindeki yol `~/Desktop/Business/Peakup Belgeler/strateji-gunlugu.md`; İspanya `~/Desktop/calisma/İspanya/gunluk.md` (2026-12-18'den beri duraklatıldı); Continental `~/Desktop/Freelance Projects/Project Directory/continental-yelda/gunluk.md`; girişim fikri `~/Desktop/Parallax Technologies LLC/girisim/README.md`; mentorluk ve programlar `~/Desktop/Parallax Technologies LLC/Mentorluk/README.md`; görüşme kayıtları `~/Desktop/Business/gorusme-kayitlari/README.md`; yön üzerine düşünce notları (karar değil) `~/Desktop/Data House/life/world.md`; kişisel plan ve kararlar `~/ObsidianVault/Plan/burakcem-plani.md` (kişisel, kopyalanmaz).
+
 ## Şu anki hedef
 
 Atölye (12 Aralık, 10 ödeme) kurucu kararıyla 2026-11-25'te self-branding'e devredildi: hedef, ölçü, eğitim sayfası ve ilk ücretli teklif maddeleri `~/Mac-Projects/parallax-content/reel-fabrikasi/docs/TODO.md` "Atölye" bölümünde. local-assistant yalnız self-branding isteyince web sayfası ve DM otomasyonu işlerinde yardım eder. Yeni omurga hedefi kurucu koyunca buraya yazılır.
 
 ## Günlük
+
+### 2026-12-23
+- Düşünce notu, karar değil (kurucu 2026-12-23: omurga güncellenirken bakış açısı olarak kalsın): kurumsal yapay zeka benimsemesi katmanı kalıcı hendek değil, geçiş penceresi; bu pencerede emek gelirini sahipliğe (hisse, müşteri ilişkisi, dağıtım, kitle) çevirmek; iki durumda da işe yarayan hamle müşteriye ve dağıtıma sahip olmak. Gerekçe, karşı argüman ve kaynaklar yalnız `~/Desktop/Data House/life/world.md` "Yapay zekanın geleceği"; okunan yazılar `~/Desktop/Data House/okumalar/`.
 
 ### 2026-12-06
 - Kurucunun omurgaya ve Parallax'ın yönüne aday tezi (henüz karar değil, "aklında olsun"): araçlar tek yüze toplanacak (Copilot Power Apps, Fabric, RPA gibi araçları yutacak; 2026-12-03 PEAKUP toplantısındaki görüş). Yeni dönemin işi yapay zekâ ajanlarının governance, adoption, development ve security'si. Kurucunun notu, aynen: "yapay zeka geliştikçe, araç uzmanlıkları değil alan uzmanlıkları değer kazanacak. "power platform developer" "ios developer" yerine eski "sistem mimarı" "altyapı network uzmanı" talebi oluşacak. araçlar tek yüzleştikçe, önümüzdeki on yılda "yazılım prompterı", "dizayn prompterı" gibi roller olabilir. kimse power bi'a doğrudan veri yüklemeyecek. copilota verip, onun power bi'ın yaptıklarını yapmasını ve bize göstermesini isteyeceğiz; nasıl yaptığı, hangi aracı kullandığı, hangi lisansa sahip olduğunun bilgisi, daha da ileride seçimi bizde olmayacak belki." parallaxtechnologies.net'teki yaklaşım bölümü bu tezin müşteriye dönük haliyle yazılıyor (governance, adoption, development, security); tezin kendisi siteye kopyalanmadı.
